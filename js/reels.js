@@ -1,4 +1,4 @@
-// 9fills: der Reel-Kreis im ersten Bildschirm.
+// 9fills: der Reel-Kreis und der Übergang ins Handy.
 //
 // REELS TAUSCHEN
 //   Datei in medien/ ablegen und hier eintragen, fertig.
@@ -20,6 +20,7 @@ const reels = [
   const RUHE = 6000;          // Pause nach der letzten Bedienung
   const TEMPO = 6.5;          // Federung beim Drehen, höher = schneller
   const NEIGUNG = 8;          // Grad, Blick von oben
+  const FLUG_AM_HANDY = true; // false: am Handy blendet das Reel nur ein, falls der Übergang ruckelt
   const SCHWELLE = 6;         // Pixel, ab denen aus Tippen ein Ziehen wird
 
   const kreis = document.getElementById("reel-kreis");
@@ -78,6 +79,7 @@ const reels = [
       karten.forEach(function (karte) {
         if (karte.reel === reel) karte.poster.style.backgroundImage = 'url("' + reel.poster + '")';
       });
+      if (karten[vorne].reel === reel) feedPoster.style.backgroundImage = karten[vorne].poster.style.backgroundImage;
     };
     probe.src = reel.poster;
   });
@@ -146,10 +148,11 @@ const reels = [
   /* ---------- Videos ---------- */
 
   let imBild = false;
+  let unterwegs = false;      // das vordere Reel ist auf dem Weg ins Handy oder schon dort
   const fehlend = new Set();
 
   function aktiv() {
-    return imBild && !document.hidden;
+    return imBild && !unterwegs && !document.hidden;
   }
 
   function ladeVideo(karte) {
@@ -235,6 +238,7 @@ const reels = [
     }
     spieleVorderes(false);
     zeigeVideoZustand();
+    setzeFeedReel(karte.reel);
   }
 
   function zeigeVideoZustand() {
@@ -419,9 +423,136 @@ const reels = [
     zeigeVideoZustand();
   }
 
+  /* ---------- Übergang: das vordere Reel legt sich ins Handy ---------- */
+
+  const platz = document.getElementById("feed-platz");
+  const feedReel = document.getElementById("feed-reel");
+  const feedPoster = document.getElementById("feed-poster");
+  const feedStart = document.getElementById("feed-start");
+  const schmal = window.matchMedia("(max-width: 1099px)");
+  let strecke = null;
+  let feedVideo = null;
+  let feedSichtbar = false;
+  let scrollBild = 0;
+
+  function setzeFeedReel(reel) {
+    document.getElementById("feed-initiale").textContent = reel.name.replace("Demo ", "").charAt(0);
+    document.getElementById("feed-name").textContent = reel.name;
+    document.getElementById("feed-karte-name").textContent = reel.name;
+    document.getElementById("feed-karte-art").textContent = reel.art;
+    feedPoster.style.backgroundImage = karten[vorne].poster.style.backgroundImage;
+    if (feedVideo) {
+      feedVideo.pause();
+      feedVideo.remove();
+      feedVideo = null;
+    }
+    feedReel.classList.remove("laeuft");
+    if (feedSichtbar) spieleFeed(false);
+  }
+
+  function spieleFeed(perKlick) {
+    const karte = karten[vorne];
+    ladeVideo(karte);
+    if (!karte.video || document.hidden) return;   // Datei fehlt: die Fläche mit dem Namen bleibt stehen
+    if (wenigBewegung.matches && !perKlick) {
+      feedStart.hidden = Boolean(feedVideo && !feedVideo.paused);
+      return;
+    }
+    if (!feedVideo) {
+      const video = document.createElement("video");
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.setAttribute("muted", "");
+      video.setAttribute("playsinline", "");
+      video.className = "karte-video";
+      video.addEventListener("error", function () {
+        video.remove();
+        if (video === feedVideo) feedVideo = null;
+        feedStart.hidden = true;
+      });
+      video.addEventListener("playing", function () { feedReel.classList.add("laeuft"); });
+      video.addEventListener("loadedmetadata", function () { video.currentTime = karte.video.currentTime; });
+      video.src = karte.reel.video;
+      feedPoster.after(video);
+      feedVideo = video;
+    }
+    feedStart.hidden = true;
+    const video = feedVideo;
+    const versuch = video.play();
+    if (versuch) versuch.catch(function () {
+      if (video === feedVideo && feedSichtbar && video.paused && !video.error) feedStart.hidden = false;
+    });
+  }
+
+  function messeStrecke() {
+    const s = szene.getBoundingClientRect();
+    const p = platz.getBoundingClientRect();
+    const breite = karten[0].el.offsetWidth;
+    const hoehe = window.innerHeight;
+    const vonY = s.top + window.scrollY + breite * 1.12;     // Mitte der vorderen Karte
+    const nachY = p.top + window.scrollY + p.height / 2;
+    const start = Math.max(16, vonY - hoehe * 0.42);
+    strecke = {
+      x: s.left + s.width / 2 - (p.left + p.width / 2),
+      y: vonY - nachY,
+      groesse: breite / p.width,
+      start: start,
+      ende: Math.max(start + 200, nachY - hoehe * 0.55)
+    };
+    fliege();
+  }
+
+  function fliege() {
+    scrollBild = 0;
+    if (!strecke) return;
+    const roh = (window.scrollY - strecke.start) / (strecke.ende - strecke.start);
+    const anteil = Math.max(0, Math.min(1, roh));
+    const einfach = wenigBewegung.matches || (schmal.matches && !FLUG_AM_HANDY);
+    const weich = anteil * anteil * (3 - 2 * anteil);
+    const rest = 1 - weich;
+
+    if (einfach) {
+      feedReel.style.transform = "none";
+      feedReel.style.opacity = wenigBewegung.matches ? 1 : weich.toFixed(3);
+    } else {
+      const kippen = -8 * rest + 28 * Math.sin(Math.PI * weich);
+      feedReel.style.opacity = 1;
+      feedReel.style.transform = anteil === 1 ? "none" :
+        "translate(" + strecke.x * rest + "px," + strecke.y * rest + "px) perspective(1400px) rotateX(" + kippen + "deg) scale(" + (1 + (strecke.groesse - 1) * rest) + ")";
+    }
+    const los = anteil > 0 && !einfach;
+    feedReel.classList.toggle("wartet-im-kreis", anteil === 0 && !einfach);
+    if (los !== unterwegs) {
+      unterwegs = los;
+      ring.classList.toggle("ist-leer", los);
+      sichtbarkeit();
+    }
+    const sehen = anteil > 0 && window.scrollY < strecke.ende + window.innerHeight;
+    if (sehen !== feedSichtbar) {
+      feedSichtbar = sehen;
+      if (sehen) spieleFeed(false);
+      else if (feedVideo) feedVideo.pause();
+    }
+  }
+
+  feedStart.addEventListener("click", function () { spieleFeed(true); });
+  window.addEventListener("scroll", function () {
+    if (!scrollBild) scrollBild = requestAnimationFrame(fliege);
+  }, { passive: true });
+
   messen();
   bewegungsWunsch();
-  window.addEventListener("resize", messen);
+  messeStrecke();
+  new ResizeObserver(messeStrecke).observe(document.body);
+  window.addEventListener("resize", function () {
+    messen();
+    messeStrecke();
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden && feedVideo) feedVideo.pause();
+    else if (feedSichtbar) spieleFeed(false);
+  });
   document.addEventListener("visibilitychange", sichtbarkeit);
   wenigBewegung.addEventListener("change", bewegungsWunsch);
   new IntersectionObserver(function (eintraege) {

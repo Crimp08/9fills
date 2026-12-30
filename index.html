@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9fills | Fertige Werbekampagnen für dein Produkt</title>
-<meta name="description" content="Du schickst Fotos von deinem Produkt. In 7 Tagen bekommst du Videos, Bilder und Texte für Instagram und Facebook, fertig zum Hochladen und zum Festpreis.">
+<title>9fills | Werbung, die sich um dein Produkt dreht</title>
+<meta name="description" content="9fills macht aus deinen Produktfotos eine fertige Kampagne für Instagram und Facebook: 4 Videos, 5 Bilder, 3 Texte. Einmalig 149 €, kein Abo.">
 <link rel="canonical" href="https://9fills.de/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0B0B0D">
@@ -14,8 +14,8 @@
 <meta property="og:site_name" content="9fills">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://9fills.de/">
-<meta property="og:title" content="9fills | Fertige Werbekampagnen für dein Produkt">
-<meta property="og:description" content="Du schickst Fotos von deinem Produkt. In 7 Tagen bekommst du Videos, Bilder und Texte für Instagram und Facebook, fertig zum Hochladen und zum Festpreis.">
+<meta property="og:title" content="9fills | Werbung, die sich um dein Produkt dreht">
+<meta property="og:description" content="9fills macht aus deinen Produktfotos eine fertige Kampagne für Instagram und Facebook: 4 Videos, 5 Bilder, 3 Texte. Einmalig 149 €, kein Abo.">
 <meta property="og:image" content="https://9fills.de/assets/9fills-vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/9fills-favicon.svg">
 <link rel="apple-touch-icon" href="assets/9fills-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/style.css?v=15">
 <script>document.documentElement.classList.add("js")</script>
 <!-- Farbumschalter nur für die Vorschau (?farbe=lila), vor dem Livegang entfernen -->
 <script>if (new URLSearchParams(location.search).get("farbe") === "lila") document.documentElement.dataset.farbe = "lila"</script>
@@ -47,7 +47,12 @@
     "addressLocality": "Reutlingen",
     "addressCountry": "DE"
   },
-  "areaServed": "DE"
+  "areaServed": "DE",
+  "makesOffer": [
+    { "@type": "Offer", "name": "Startkampagne", "description": "4 Videos, 5 Bilder und 3 Textvarianten für ein Produkt, einmalig", "price": "149", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Betreuung", "description": "Posten, 3 neue Videos, 3 neue Bilder, Kontrolle und Monatsbericht, monatlich kündbar", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "99", "priceCurrency": "EUR", "unitCode": "MON" } },
+    { "@type": "Offer", "name": "Einzelvideo", "description": "Ein Video im Hochformat, einmalig", "price": "49", "priceCurrency": "EUR" }
+  ]
 }
 </script>
 </head>
@@ -59,24 +64,23 @@
     <a href="#inhalt" class="logo" aria-label="9fills, zur Startseite">9fills</a>
     <nav class="kopf-nav" aria-label="Hauptnavigation">
       <ul>
-          <li><a href="#beispiele">Beispiele</a></li>
-          <li><a href="#ablauf">Ablauf</a></li>
-          <li><a href="#preise">Preise</a></li>
-          <li><a href="#fragen">Fragen</a></li>
+        <li><a href="#reel-kreis">Beispiele</a></li>
+        <li><a href="#ablauf">Ablauf</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#fragen">Fragen</a></li>
       </ul>
     </nav>
-    <a href="#formular" class="knopf">Anfragen</a>
+    <a href="#formular" class="knopf knopf-linie">Anfragen</a>
     <button type="button" class="menu-knopf" id="menu-knopf" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span></button>
   </div>
   <nav class="menu" id="menu" aria-label="Menü" hidden>
     <div class="breite">
       <ul>
-          <li><a href="#beispiele">Beispiele</a></li>
-          <li><a href="#ablauf">Ablauf</a></li>
-          <li><a href="#preise">Preise</a></li>
-          <li><a href="#fragen">Fragen</a></li>
-          <li><a href="ueber-uns.html">Über uns</a></li>
-          <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="#reel-kreis">Beispiele</a></li>
+        <li><a href="#ablauf">Ablauf</a></li>
+        <li><a href="#preise">Preise</a></li>
+        <li><a href="#fragen">Fragen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
       </ul>
     </div>
   </nav>
@@ -87,9 +91,9 @@
   <div class="breite start-raster">
     <div class="start-text">
       <h1 id="start-titel">Werbung, die sich um dein Produkt dreht.</h1>
-      <p class="einleitung">9fills macht aus deinen Produktfotos eine fertige Kampagne für Instagram und Facebook. Einmalig 149&nbsp;€, kein Abo.</p>
+      <p class="einleitung">9fills macht aus deinen Produktfotos eine fertige Kampagne für Instagram und Facebook. Einmalig <span data-preis="kampagne">149</span>&nbsp;€, kein Abo.</p>
       <div class="start-aktionen">
-        <a href="#formular" class="knopf" data-waehle="Werbekampagne">Startkampagne anfragen</a>
+        <a href="#formular" class="knopf" data-waehle="Startkampagne">Startkampagne anfragen</a>
         <a href="#preise" class="textlink">Preise ansehen</a>
       </div>
     </div>
@@ -118,54 +122,44 @@
   </div>
 </section>
 
-<section class="paket" id="paket" aria-labelledby="paket-titel">
-  <div class="breite">
-    <h2 id="paket-titel">Ein Produkt. Alles, was die Kampagne braucht.</h2>
-    <p class="einleitung">Ein Video allein ist noch keine Werbung. Deshalb bekommst du das ganze Paket.</p>
-
-    <div class="lieferung">
-      <div class="lieferung-marke">
-        <strong data-feld="marke">Demo Atelier</strong>
-        <span class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</span>
+<section class="feed" id="feed" aria-labelledby="feed-titel">
+  <div class="breite feed-raster">
+    <div class="handy">
+      <div class="handy-rest" aria-hidden="true"></div>
+      <div class="handy-kopf">
+        <span class="handy-bild" id="feed-initiale" aria-hidden="true">L</span>
+        <p><strong id="feed-name">Demo Limo</strong><span>Anzeige</span></p>
       </div>
-      <div class="lieferung-raster">
-        <div class="lieferung-block">
-          <p class="posten"><strong>4 Videos</strong> im Hochformat, je bis zu 15 Sekunden, mit Musik und Text: eines zeigt das Produkt groß, eines im Alltag, eines im Stil einer Empfehlung, eines erklärt in wenigen Sekunden den größten Vorteil</p>
-          <div class="reihe-videos">
-            <figure><div class="kachel kachel-video" data-datei="video-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Klein. Fein. Deins.</p></div><figcaption>Das Produkt groß</figcaption></figure>
-            <figure><div class="kachel kachel-video kachel-oben" data-datei="video-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Klein genug für jeden Tag.</p></div><figcaption>Im Alltag</figcaption></figure>
-            <figure><div class="kachel kachel-video" data-datei="video-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:12">Unser Tipp zum Verschenken.</p></div><figcaption>Im Stil einer Empfehlung</figcaption></figure>
-            <figure><div class="kachel kachel-video kachel-oben" data-datei="video-4"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:8">Einmal anlegen. Immer tragen.</p></div><figcaption>Der größte Vorteil</figcaption></figure>
-          </div>
-        </div>
-        <div class="lieferung-block">
-          <p class="posten"><strong>5 Bilder</strong> für Anzeigen im Feed</p>
-          <div class="reihe-bilder">
-            <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Schön genug für den einen.</p></div>
-            <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:11">Jeans oder Abendkleid? Ja.</p></div>
-            <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Ein Ring. Kein Anlass nötig.</p></div>
-            <div class="kachel kachel-oben" data-datei="bild-4"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Für dich. Von dir.</p></div>
-            <div class="kachel" data-datei="bild-5"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:8">Montag darf auch glänzen.</p></div>
-          </div>
-        </div>
-        <div class="lieferung-block">
-          <p class="posten"><strong>3 Textvarianten,</strong> damit sich zeigt, was besser ankommt</p>
-          <ul class="varianten">
-            <li><p data-feld="text">Klein genug für jeden Tag. Schön genug für den einen.</p></li>
-            <li><p data-feld="variante-1">Jeans oder Abendkleid? Ja.</p></li>
-            <li><p data-feld="variante-2">Für dich. Von dir. Ohne Anlass.</p></li>
-          </ul>
+      <div class="handy-platz" id="feed-platz">
+        <div class="handy-reel" id="feed-reel">
+          <p class="karte-name" id="feed-karte-name">Demo Limo</p>
+          <p class="karte-art" id="feed-karte-art">Getränk</p>
+          <div class="karte-poster" id="feed-poster" style="background-image:url(medien/demo-limo.webp)"></div>
+          <button type="button" class="handy-start" id="feed-start" aria-label="Video starten" hidden></button>
         </div>
       </div>
-      <div class="posten-liste">
-        <p><strong>Fertig zum Hochladen</strong> Wir schicken dir alle Dateien. Du lädst sie selbst bei Instagram und Facebook hoch.</p>
-        <p><strong>Einmal zahlen, fertig</strong> Kein Abo. Und wir brauchen keinen Zugriff auf deine Konten.</p>
-      </div>
+      <div class="handy-fuss" aria-hidden="true"><span></span><span></span></div>
     </div>
+    <h2 id="feed-titel">So sehen deine Kunden es: mitten im Feed.</h2>
   </div>
 </section>
 
-<section class="abschnitt formate-abschnitt" id="formate" aria-labelledby="formate-titel">
+<section class="abschnitt" id="paket" aria-labelledby="paket-titel">
+  <div class="breite">
+    <h2 id="paket-titel">Was du bekommst</h2>
+    <p class="einleitung">Ein Video allein ist noch keine Werbung. Deshalb bekommst du das ganze Paket.</p>
+    <ul class="posten-raster">
+      <li><strong>4 Videos</strong><p>Im Hochformat, je bis zu 15 Sekunden, mit Musik und Text. Eines zeigt das Produkt groß, eines im Alltag, eines im Stil einer Empfehlung, eines erklärt den größten Vorteil.</p></li>
+      <li><strong>5 Bilder</strong><p>Für Anzeigen im Feed.</p></li>
+      <li><strong>3 Textvarianten</strong><p>Damit sich zeigt, was besser ankommt.</p></li>
+      <li><strong>1 Korrekturrunde</strong><p>Du siehst alles vorab und sagst, was anders soll.</p></li>
+      <li><strong>3 Werktage</strong><p>So lange dauert es, sobald Zahlung und Fotos da sind.</p></li>
+      <li><strong>Fertige Dateien</strong><p>Du lädst sie selbst hoch. Oder du buchst die Betreuung dazu, dann posten wir für dich.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="abschnitt hell" id="formate" aria-labelledby="formate-titel">
   <div class="breite formate-raster">
     <div>
       <h2 id="formate-titel">Wir kennen die Formate, die gerade laufen.</h2>
@@ -184,115 +178,68 @@
   </div>
 </section>
 
-<section class="abschnitt" id="beispiele" aria-labelledby="beispiele-titel">
+<section class="abschnitt" id="ablauf" aria-labelledby="ablauf-titel">
   <div class="breite">
-    <h2 id="beispiele-titel">Drei Demo-Kampagnen zum Anschauen.</h2>
-    <p class="einleitung">Die Marken sind erfunden, die Machart ist echt: So sieht aus, was du von uns bekommst.</p>
-
-    <article class="beispiel" data-beispiel="getraenk">
-      <div class="beispiel-raster">
-        <div class="kachel kachel-video kachel-gross" data-datei="video-2"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:7">Auch im Januar.</p></div>
-        <div class="beispiel-seite">
-          <div class="beispiel-info">
-            <div><h3 data-feld="marke">Demo Limo</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
-            <p class="beispiel-text" data-feld="text">Schmeckt nach Sommer. Auch im Januar.</p>
-            <span class="beispiel-knopf" data-feld="button">Jetzt probieren</span>
-          </div>
-          <div class="beispiel-bilder">
-            <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:10">Kalt stellen. Aufmachen.</p></div>
-            <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:8">Zitrone, Wasser, Sprudel.</p></div>
-            <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:8">Schmeckt nach Sommer.</p></div>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <article class="beispiel beispiel-zwei" data-beispiel="kosmetik">
-      <div class="beispiel-raster">
-        <div class="kachel kachel-video kachel-gross kachel-oben" data-datei="video-2"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:6">Eine Creme.</p></div>
-        <div class="beispiel-seite">
-          <div class="beispiel-info">
-            <div><h3 data-feld="marke">Demo Skin</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
-            <p class="beispiel-text" data-feld="text">Eine Creme. Morgens und abends. Mehr brauchst du nicht.</p>
-            <span class="beispiel-knopf" data-feld="button">Zum Shop</span>
-          </div>
-          <div class="beispiel-bilder">
-            <div class="kachel kachel-oben" data-datei="bild-1"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:7">Morgens und abends.</p></div>
-            <div class="kachel" data-datei="bild-2"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:8">Mehr brauchst du nicht.</p></div>
-          </div>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <article class="beispiel beispiel-voll" data-beispiel="schmuck">
-    <div class="streifen">
-      <div class="kachel kachel-video" data-datei="video-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Klein genug für jeden Tag.</p></div>
-      <div class="kachel kachel-video kachel-oben" data-datei="video-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:12">Unser Tipp zum Verschenken.</p></div>
-      <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Schön genug für den einen.</p></div>
-      <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:11">Jeans oder Abendkleid? Ja.</p></div>
-      <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Ein Ring. Kein Anlass nötig.</p></div>
-    </div>
-    <div class="breite">
-          <div class="beispiel-info">
-            <div><h3 data-feld="marke">Demo Atelier</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
-            <p class="beispiel-text" data-feld="text">Klein genug für jeden Tag. Schön genug für den einen.</p>
-            <span class="beispiel-knopf" data-feld="button">Kollektion ansehen</span>
-          </div>
-    </div>
-  </article>
-</section>
-
-<section class="abschnitt hell" id="ablauf" aria-labelledby="ablauf-titel">
-  <div class="breite">
-    <h2 id="ablauf-titel">Wir machen die Werbung. Du lädst sie hoch.</h2>
+    <h2 id="ablauf-titel">So läuft’s ab</h2>
     <ol class="schritte">
-      <li><h3>Kurz schreiben.</h3><p>Du sagst uns, welches Produkt du bewerben willst, und schickst den Link zu deinem Shop.</p></li>
-      <li><h3>Fotos schicken.</h3><p>Fünf bis zehn Fotos vom Produkt reichen, von allen Seiten und bei gutem Licht. Das Handy genügt.</p></li>
-      <li><h3>Ansehen und freigeben.</h3><p>Du siehst alles vorab. Eine Korrekturrunde ist dabei.</p></li>
-      <li><h3>Selbst hochladen.</h3><p>Wir schicken dir die fertigen Dateien. Du lädst sie auf deinen eigenen Konten bei Instagram und Facebook hoch. Damit ist unser Auftrag erledigt.</p></li>
+      <li><h3>Du schreibst uns.</h3><p>Du sagst uns, welches Produkt du bewerben willst, und schickst fünf bis zehn Produktfotos. Das Handy genügt.</p></li>
+      <li><h3>Wir erstellen alles.</h3><p>Videos, Bilder und Texte sind in 3 Werktagen fertig. Es geht los, sobald Zahlung und Fotos da sind.</p></li>
+      <li><h3>Du gibst frei.</h3><p>Du siehst alles vorab. Eine Korrekturrunde ist dabei.</p></li>
+      <li><h3>Die Werbung geht raus.</h3><p>Du lädst die fertigen Dateien selbst hoch. Oder du buchst die Betreuung dazu, dann übernehmen wir das Posten.</p></li>
     </ol>
-    <a class="textlink" href="ablauf.html">Welche Fotos gut funktionieren</a>
+    <a class="textlink" href="ablauf.html#fotos">Welche Fotos gut funktionieren</a>
   </div>
 </section>
 
-<section class="abschnitt dunkel" id="preise" aria-labelledby="preise-titel">
+<section class="abschnitt hell" id="preise" aria-labelledby="preise-titel">
   <div class="breite">
-    <h2 id="preise-titel">Ein Festpreis. Kein Abo.</h2>
-
+    <h2 id="preise-titel">Preise</h2>
     <div class="angebote">
       <div class="angebot angebot-start">
-        <h3>Werbekampagne</h3>
-        <p><span class="preis-riesig"><span data-preis="kampagne">149</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
-        <p class="versprechen">4 Videos, 5 Bilder, alles fertig zum Hochladen.</p>
+        <h3>Startkampagne</h3>
+        <p><span class="preis"><span data-preis="kampagne">149</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
+        <p>4 Videos, 5 Bilder, alles fertig zum Hochladen. Kein Abo.</p>
         <ul class="inhalt">
           <li>Für ein Produkt</li>
           <li>4 Videos</li>
           <li>5 Bilder</li>
           <li>3 Textvarianten</li>
-          <li>Formate, die gerade laufen</li>
           <li>1 Korrekturrunde</li>
+          <li>Fertig in 3 Werktagen</li>
         </ul>
-        <a href="#formular" class="knopf" data-waehle="Werbekampagne">Werbekampagne anfragen</a>
+        <a href="#formular" class="knopf" data-waehle="Startkampagne">Startkampagne anfragen</a>
       </div>
-
-      <div class="angebot angebot-einzeln">
-        <h3>Nur ein Video</h3>
-        <p><span class="preis-mittel"><span data-preis="video">49</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
+      <div class="angebot">
+        <h3>Betreuung</h3>
+        <p><span class="preis"><span data-preis="betreuung">99</span>&nbsp;€</span> <span class="preis-art">im Monat, monatlich kündbar</span></p>
+        <p>Zum Dazubuchen: Wir übernehmen das Posten und die Betreuung.</p>
+        <ul class="inhalt">
+          <li>Wir posten für dich</li>
+          <li>3 neue Videos im Monat</li>
+          <li>3 neue Bilder im Monat</li>
+          <li>Kontrolle der Kampagne</li>
+          <li>Monatsbericht</li>
+        </ul>
+        <p class="klein">Sinnvoll ab etwa 300&nbsp;€ Werbebudget im Monat.</p>
+        <a href="#formular" class="knopf knopf-linie" data-waehle="Startkampagne mit Betreuung">Mit Betreuung anfragen</a>
+      </div>
+      <div class="angebot">
+        <h3>Einzelvideo</h3>
+        <p><span class="preis"><span data-preis="video">49</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
+        <p>Ein Video zum Ausprobieren. Du lädst es selbst hoch.</p>
         <ul class="inhalt">
           <li>Bis zu 15 Sekunden</li>
           <li>Hochformat</li>
           <li>Mit Musik und Text</li>
         </ul>
-        <a href="#formular" class="knopf knopf-hell" data-waehle="Nur ein Video">Ein Video anfragen</a>
+        <a href="#formular" class="knopf knopf-linie" data-waehle="Einzelvideo">Einzelvideo anfragen</a>
       </div>
     </div>
-
-    <p class="klein preis-hinweis">Das Hochladen übernimmst du. Willst du bezahlte Anzeigen schalten, kommt dein Werbebudget dazu. Du zahlst es direkt an Meta, nicht an uns. Angebot für Unternehmen. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
+    <p class="preis-hinweis">Das Werbebudget zahlst du direkt an Meta, es ist nicht im Preis enthalten. Angebot für Unternehmen. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
   </div>
 </section>
 
-<section class="abschnitt hell" aria-labelledby="klartext-titel">
+<section class="abschnitt" aria-labelledby="klartext-titel">
   <div class="breite klartext-raster">
     <h2 id="klartext-titel">Was wir dir nicht versprechen.</h2>
     <div class="klartext">
@@ -303,41 +250,49 @@
   </div>
 </section>
 
-<section class="abschnitt" id="fragen" aria-labelledby="fragen-titel">
+<section class="abschnitt hell" id="fragen" aria-labelledby="fragen-titel">
   <div class="breite">
-    <h2 id="fragen-titel">Fragen, die oft kommen.</h2>
+    <h2 id="fragen-titel">Häufige Fragen</h2>
     <div class="fragen">
       <details>
-        <summary>Für welche Produkte passt das?</summary>
-        <p>Für alles, was man zeigen und online kaufen kann. Bei Produkten mit strengen Werberegeln, zum Beispiel Alkohol, Nahrungsergänzung oder Medizin, klären wir vorher, was erlaubt ist.</p>
+        <summary>Für wen passt das?</summary>
+        <p>Für Unternehmen, die ein eigenes Produkt haben und es auf Instagram und Facebook bewerben wollen. Bei Produkten mit strengen Werberegeln, zum Beispiel Alkohol, Nahrungsergänzung oder Medizin, klären wir vorher, was erlaubt ist.</p>
       </details>
       <details>
-        <summary>Wer lädt die Videos hoch?</summary>
-        <p>Du. Wir schicken dir alle Videos, Bilder und Texte fertig zu, und du lädst sie auf deinen eigenen Konten hoch. Wir brauchen keine Zugangsdaten von dir.</p>
+        <summary>Was brauche ich dafür?</summary>
+        <p>Fünf bis zehn Fotos von deinem Produkt, von allen Seiten und bei gutem Licht. Das Handy genügt. Einschicken musst du dein Produkt in der Regel nicht.</p>
       </details>
       <details>
-        <summary>Muss ich mein Produkt einschicken?</summary>
-        <p>In der Regel nicht. Gute Fotos von allen Seiten reichen.</p>
+        <summary>Wer postet die Videos?</summary>
+        <p>Du bekommst alle Dateien fertig und lädst sie selbst hoch. Wenn du das nicht selbst machen willst, buchst du die Betreuung dazu. Dann übernehmen wir das Posten.</p>
+      </details>
+      <details>
+        <summary>Wie wird bezahlt?</summary>
+        <p>Zuerst. Sobald deine Zahlung und deine Fotos da sind, legen wir los. Die Startkampagne zahlst du einmal, sie ist kein Abo.</p>
+      </details>
+      <details>
+        <summary>Wie lange dauert es?</summary>
+        <p>3 Werktage, sobald Zahlung und Fotos da sind.</p>
       </details>
       <details>
         <summary>Was, wenn mir das Ergebnis nicht gefällt?</summary>
         <p>Du siehst alles vorab, und eine Korrekturrunde ist im Preis enthalten.</p>
       </details>
     </div>
-    <a class="textlink fragen-mehr" href="faq.html">Alle Fragen ansehen</a>
   </div>
 </section>
 
 <section class="abschnitt kontakt" id="kontakt" aria-labelledby="kontakt-titel">
   <div class="breite">
     <h2 id="kontakt-titel">Zeig uns dein Produkt.</h2>
-    <p class="einleitung">Wir melden uns innerhalb von 24 Stunden mit einer ersten Idee für deine Kampagne.</p>
+    <p class="einleitung">Antwort innerhalb von 24 Stunden.</p>
 
     <div class="kontakt-raster">
       <div>
         <form class="formular" id="formular" action="https://api.web3forms.com/submit" method="POST" aria-label="Kampagne anfragen">
           <input type="hidden" name="access_key" value="d79c8712-cd1a-4322-ae8e-49f9805f9264">
           <input type="hidden" name="subject" value="Neue Anfrage über 9fills.de">
+          <input type="hidden" name="paket" id="paket-auswahl" value="Noch offen">
           <input type="checkbox" name="botcheck" class="falle" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="feld">
             <label for="name">Name</label>
@@ -350,21 +305,9 @@
             <p class="feld-fehler" id="email-fehler" hidden>Bitte trag eine gültige E-Mail-Adresse ein.</p>
           </div>
           <div class="feld">
-            <label for="produkt">Welches Produkt möchtest du bewerben?</label>
-            <input id="produkt" name="produkt" type="text" required aria-describedby="produkt-fehler">
+            <label for="produkt">Produkt oder Shop-Link</label>
+            <input id="produkt" name="produkt" type="text" required autocapitalize="none" aria-describedby="produkt-fehler">
             <p class="feld-fehler" id="produkt-fehler" hidden>Bitte schreib kurz, um welches Produkt es geht.</p>
-          </div>
-          <div class="feld">
-            <label for="link">Link zu Shop oder Produkt <span>(freiwillig)</span></label>
-            <input id="link" name="link" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false">
-          </div>
-          <div class="feld">
-            <label for="paket-auswahl">Womit möchtest du starten?</label>
-            <select id="paket-auswahl" name="paket">
-              <option>Werbekampagne</option>
-              <option>Nur ein Video</option>
-              <option selected>Weiß ich noch nicht</option>
-            </select>
           </div>
           <div class="feld">
             <label for="nachricht">Nachricht <span>(freiwillig)</span></label>
@@ -387,7 +330,7 @@
 </section>
 </main>
 
-<footer class="fuss dunkel">
+<footer class="fuss">
   <div class="breite">
     <div class="fuss-raster">
       <div class="fuss-ueber">
@@ -396,15 +339,13 @@
       </div>
       <nav aria-label="Angebot">
         <ul>
-          <li><a href="#beispiele">Beispiele</a></li>
           <li><a href="ablauf.html">Ablauf</a></li>
           <li><a href="#preise">Preise</a></li>
-          <li><a href="faq.html">Alle Fragen</a></li>
+          <li><a href="#fragen">Fragen</a></li>
         </ul>
       </nav>
-      <nav aria-label="Unternehmen">
+      <nav aria-label="Rechtliches">
         <ul>
-          <li><a href="ueber-uns.html">Über uns</a></li>
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
@@ -419,8 +360,8 @@
   </div>
 </footer>
 
-<script src="js/config.js?v=4"></script>
-<script src="js/main.js?v=6"></script>
-<script src="js/reels.js?v=1"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/main.js?v=7"></script>
+<script src="js/reels.js?v=2"></script>
 </body>
 </html>

@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ablauf und Produktfotos | 9fills</title>
-<meta name="description" content="So entsteht deine Werbekampagne in vier Schritten, und so machst du mit dem Handy gute Fotos von deinem Produkt.">
+<meta name="description" content="So entsteht deine Werbekampagne in vier Schritten, und diese Produktfotos helfen uns dabei.">
 <link rel="canonical" href="https://9fills.de/ablauf.html">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#0B0B0D">
 <meta name="format-detection" content="telephone=no">
 
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://9fills.de/ablauf.html">
 <meta property="og:title" content="Ablauf und Produktfotos | 9fills">
-<meta property="og:description" content="So entsteht deine Werbekampagne in vier Schritten, und so machst du mit dem Handy gute Fotos von deinem Produkt.">
+<meta property="og:description" content="So entsteht deine Werbekampagne in vier Schritten, und diese Produktfotos helfen uns dabei.">
 <meta property="og:image" content="https://9fills.de/assets/9fills-vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,8 +25,10 @@
 <link rel="icon" type="image/svg+xml" href="assets/9fills-favicon.svg">
 <link rel="apple-touch-icon" href="assets/9fills-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=15">
 <script>document.documentElement.classList.add("js")</script>
+<!-- Farbumschalter nur für die Vorschau (?farbe=lila), vor dem Livegang entfernen -->
+<script>if (new URLSearchParams(location.search).get("farbe") === "lila") document.documentElement.dataset.farbe = "lila"</script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
@@ -36,24 +38,23 @@
     <a href="index.html" class="logo" aria-label="9fills, zur Startseite">9fills</a>
     <nav class="kopf-nav" aria-label="Hauptnavigation">
       <ul>
-          <li><a href="index.html#beispiele">Beispiele</a></li>
-          <li><a href="index.html#ablauf">Ablauf</a></li>
-          <li><a href="index.html#preise">Preise</a></li>
-          <li><a href="index.html#fragen">Fragen</a></li>
+        <li><a href="index.html#reel-kreis">Beispiele</a></li>
+        <li><a href="index.html#ablauf">Ablauf</a></li>
+        <li><a href="index.html#preise">Preise</a></li>
+        <li><a href="index.html#fragen">Fragen</a></li>
       </ul>
     </nav>
-    <a href="index.html#kontakt" class="knopf">Kampagne anfragen</a>
+    <a href="index.html#formular" class="knopf knopf-linie">Anfragen</a>
     <button type="button" class="menu-knopf" id="menu-knopf" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span></button>
   </div>
   <nav class="menu" id="menu" aria-label="Menü" hidden>
     <div class="breite">
       <ul>
-          <li><a href="index.html#beispiele">Beispiele</a></li>
-          <li><a href="index.html#ablauf">Ablauf</a></li>
-          <li><a href="index.html#preise">Preise</a></li>
-          <li><a href="index.html#fragen">Fragen</a></li>
-          <li><a href="ueber-uns.html">Über uns</a></li>
-          <li><a href="index.html#kontakt">Kontakt</a></li>
+        <li><a href="index.html#reel-kreis">Beispiele</a></li>
+        <li><a href="index.html#ablauf">Ablauf</a></li>
+        <li><a href="index.html#preise">Preise</a></li>
+        <li><a href="index.html#fragen">Fragen</a></li>
+        <li><a href="index.html#kontakt">Kontakt</a></li>
       </ul>
     </div>
   </nav>
@@ -62,47 +63,27 @@
 <main id="inhalt">
 <section class="seite">
   <div class="breite">
-    <h1>Vom Produktfoto zur fertigen Werbung.</h1>
-    <p class="einleitung">Wir machen die Werbung, du lädst sie hoch. Sobald deine Fotos da sind, dauert es 7 Tage.</p>
-
-    <h2 class="nur-vorlesen">Die vier Schritte</h2>
-    <ol class="schritte schritte-lang">
-      <li><h3>Kurz schreiben.</h3><p>Du sagst uns, welches Produkt du bewerben willst, und schickst den Link zu deinem Shop.</p><p>Wir melden uns innerhalb von 24 Stunden mit einer ersten Idee für deine Kampagne. Passt dein Produkt nicht zu uns, sagen wir dir das auch.</p></li>
-      <li><h3>Fotos schicken.</h3><p>Fünf bis zehn Fotos vom Produkt reichen, von allen Seiten und bei gutem Licht. Das Handy genügt.</p><p>Zugangsdaten zu deinen Konten brauchen wir nicht.</p></li>
-      <li><h3>Ansehen und freigeben.</h3><p>Du siehst alles vorab. Eine Korrekturrunde ist dabei.</p><p>Schau vor allem auf dein Produkt: Stimmen Form, Farbe und Etikett? Das kannst du besser beurteilen als wir.</p></li>
-      <li><h3>Selbst hochladen.</h3><p>Wir schicken dir die fertigen Dateien. Du lädst sie auf deinen eigenen Konten bei Instagram und Facebook hoch.</p><p>Damit ist unser Auftrag erledigt. Du entscheidest selbst, wann du was postest und ob du es als bezahlte Anzeige schaltest.</p></li>
+    <h1>So läuft’s ab</h1>
+    <ol class="schritte">
+      <li><h3>Du schreibst uns.</h3><p>Du sagst uns, welches Produkt du bewerben willst, und schickst fünf bis zehn Produktfotos. Das Handy genügt.</p></li>
+      <li><h3>Wir erstellen alles.</h3><p>Videos, Bilder und Texte sind in 3 Werktagen fertig. Es geht los, sobald Zahlung und Fotos da sind.</p></li>
+      <li><h3>Du gibst frei.</h3><p>Du siehst alles vorab. Eine Korrekturrunde ist dabei.</p></li>
+      <li><h3>Die Werbung geht raus.</h3><p>Du lädst die fertigen Dateien selbst hoch. Oder du buchst die Betreuung dazu, dann übernehmen wir das Posten.</p></li>
     </ol>
 
-    <h2 id="fotos">Welche Fotos gut funktionieren.</h2>
-    <p class="einleitung">Aus deinen Fotos lernt die KI, wie dein Produkt aussieht. Je genauer man es erkennt, desto echter wird das Ergebnis.</p>
-    <div class="foto-tipps">
-      <div>
-        <h3>So klappt es</h3>
-        <ul>
-          <li>Tageslicht am Fenster, ohne Blitz</li>
-          <li>Ein ruhiger, einfarbiger Hintergrund, zum Beispiel ein weißes Blatt oder ein Tisch</li>
-          <li>Von vorne, von hinten, von beiden Seiten und von oben</li>
-          <li>Ein Foto ganz nah am Etikett oder Logo, sodass man alles lesen kann</li>
-          <li>Ein Foto in der Hand oder neben einem Alltagsgegenstand, damit die Größe klar ist</li>
-          <li>Die Originaldateien schicken, keine Bildschirmfotos</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Das macht es schwer</h3>
-        <ul>
-          <li>Unscharfe oder dunkle Fotos</li>
-          <li>Filter und veränderte Farben</li>
-          <li>Spiegelungen auf Glas oder Folie</li>
-          <li>Fotos, auf denen ein Teil des Produkts fehlt</li>
-        </ul>
-      </div>
-    </div>
-    <a href="index.html#kontakt" class="knopf">Kampagne anfragen</a>
+    <h2 id="fotos">Diese Fotos helfen uns.</h2>
+    <ul class="foto-tipps">
+      <li>Tageslicht, ohne Blitz und ohne Filter</li>
+      <li>Ruhiger, einfarbiger Hintergrund</li>
+      <li>Das ganze Produkt von allen Seiten</li>
+      <li>Ein Foto ganz nah am Etikett oder Logo</li>
+    </ul>
+    <a href="index.html#formular" class="knopf">Startkampagne anfragen</a>
   </div>
 </section>
 </main>
 
-<footer class="fuss dunkel">
+<footer class="fuss">
   <div class="breite">
     <div class="fuss-raster">
       <div class="fuss-ueber">
@@ -111,15 +92,13 @@
       </div>
       <nav aria-label="Angebot">
         <ul>
-          <li><a href="index.html#beispiele">Beispiele</a></li>
           <li><a href="ablauf.html" aria-current="page">Ablauf</a></li>
           <li><a href="index.html#preise">Preise</a></li>
-          <li><a href="faq.html">Alle Fragen</a></li>
+          <li><a href="index.html#fragen">Fragen</a></li>
         </ul>
       </nav>
-      <nav aria-label="Unternehmen">
+      <nav aria-label="Rechtliches">
         <ul>
-          <li><a href="ueber-uns.html">Über uns</a></li>
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
@@ -134,7 +113,7 @@
   </div>
 </footer>
 
-<script src="js/config.js?v=4"></script>
-<script src="js/main.js?v=5"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>
