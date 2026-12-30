@@ -194,65 +194,6 @@
     });
   }
 
-  /* Erster Bildschirm: Produkt-Auswahl als Tab-Leiste */
-
-  var buehne = document.getElementById("buehne");
-  var leiste = document.getElementById("produkt-auswahl");
-
-  if (buehne && leiste) {
-    var tabs = alle("[role='tab']", leiste).filter(function (tab) {
-      var d = demo(tab.getAttribute("data-demo"));
-      if (d && sichtbar(d)) {
-        tab.textContent = d.produkt;
-        return true;
-      }
-      tab.remove();
-      return false;
-    });
-    var panel = document.getElementById("demo-panel");
-    var wechsel;
-
-    var waehle = function (tab, sofort) {
-      if (!sofort && tab.getAttribute("aria-selected") === "true") return;
-      tabs.forEach(function (t) {
-        var aktiv = t === tab;
-        t.setAttribute("aria-selected", String(aktiv));
-        t.tabIndex = aktiv ? 0 : -1;
-      });
-      panel.setAttribute("aria-labelledby", tab.id);
-      var d = demo(tab.getAttribute("data-demo"));
-      clearTimeout(wechsel);
-      if (sofort || wenigBewegung.matches) {
-        buehne.classList.remove("wechselt");
-        fuelleBereich(buehne, d);
-        return;
-      }
-      buehne.classList.add("wechselt");
-      wechsel = setTimeout(function () {
-        fuelleBereich(buehne, d);
-        buehne.classList.remove("wechselt");
-      }, 150);
-    };
-
-    tabs.forEach(function (tab, i) {
-      tab.addEventListener("click", function () { waehle(tab); });
-      tab.addEventListener("keydown", function (event) {
-        var ziel = {
-          ArrowRight: (i + 1) % tabs.length,
-          ArrowLeft: (i - 1 + tabs.length) % tabs.length,
-          Home: 0,
-          End: tabs.length - 1
-        }[event.key];
-        if (ziel === undefined) return;
-        event.preventDefault();
-        tabs[ziel].focus();
-        waehle(tabs[ziel]);
-      });
-    });
-
-    if (tabs.length) waehle(tabs[0], true);
-  }
-
   /* Was du bekommst */
 
   var paket = document.getElementById("paket");

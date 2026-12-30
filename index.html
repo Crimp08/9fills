@@ -7,7 +7,7 @@
 <meta name="description" content="Du schickst Fotos von deinem Produkt. In 7 Tagen bekommst du Videos, Bilder und Texte für Instagram und Facebook, fertig zum Hochladen und zum Festpreis.">
 <link rel="canonical" href="https://9fills.de/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#0B0B0D">
 <meta name="format-detection" content="telephone=no">
 
 <meta property="og:type" content="website">
@@ -25,8 +25,10 @@
 <link rel="icon" type="image/svg+xml" href="assets/9fills-favicon.svg">
 <link rel="apple-touch-icon" href="assets/9fills-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 <script>document.documentElement.classList.add("js")</script>
+<!-- Farbumschalter nur für die Vorschau (?farbe=lila), vor dem Livegang entfernen -->
+<script>if (new URLSearchParams(location.search).get("farbe") === "lila") document.documentElement.dataset.farbe = "lila"</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,7 +65,7 @@
           <li><a href="#fragen">Fragen</a></li>
       </ul>
     </nav>
-    <a href="#kontakt" class="knopf">Kampagne anfragen</a>
+    <a href="#formular" class="knopf">Anfragen</a>
     <button type="button" class="menu-knopf" id="menu-knopf" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span></button>
   </div>
   <nav class="menu" id="menu" aria-label="Menü" hidden>
@@ -84,42 +86,34 @@
 <section class="start" aria-labelledby="start-titel">
   <div class="breite start-raster">
     <div class="start-text">
-      <h1 id="start-titel"><span>Dein Produkt.</span> <span>Als fertige Werbe&shy;kampagne.</span></h1>
-      <p class="einleitung">Du schickst uns Fotos von deinem Produkt. In 7 Tagen bekommst du fertige Videos, Bilder und Texte in den Formaten, die auf Instagram und Facebook gerade laufen. Du lädst sie nur noch hoch. Mit KI, deshalb ohne Drehtag und zum Festpreis.</p>
+      <h1 id="start-titel">Werbung, die sich um dein Produkt dreht.</h1>
+      <p class="einleitung">9fills macht aus deinen Produktfotos eine fertige Kampagne für Instagram und Facebook. Einmalig 149&nbsp;€, kein Abo.</p>
       <div class="start-aktionen">
-        <a href="#kontakt" class="knopf">Kampagne anfragen</a>
-        <a href="#preise" class="textlink">Was es kostet</a>
+        <a href="#formular" class="knopf" data-waehle="Werbekampagne">Startkampagne anfragen</a>
+        <a href="#preise" class="textlink">Preise ansehen</a>
       </div>
-      <p class="klein">7 Tage ab dem Zeitpunkt, an dem deine Fotos da sind.</p>
     </div>
 
-    <div class="buehne" id="buehne">
-      <div class="verwandlung" id="demo-panel" role="tabpanel" aria-labelledby="tab-getraenk" tabindex="0">
-        <div class="anzeige">
-          <span class="schild">Deine Anzeige</span>
-          <div class="handy">
-            <div class="handy-kopf">
-              <span class="handy-bild" data-feld="initiale" aria-hidden="true">L</span>
-              <div><span class="handy-marke" data-feld="marke">Demo Limo</span><span class="handy-art">Anzeige</span></div>
-            </div>
-            <div class="kachel kachel-video kachel-oben" data-datei="video-1"><p class="kachel-text" style="--n:8">Schmeckt nach Sommer. Auch im Januar.</p></div>
-            <p class="handy-text" data-feld="text">Schmeckt nach Sommer. Auch im Januar.</p>
-            <span class="handy-knopf" data-feld="button">Jetzt probieren</span>
-          </div>
-        </div>
-        <div class="foto">
-          <span class="schild">Dein Foto</span>
-          <div class="kachel kachel-foto" data-datei="foto"><p class="kachel-text" style="--n:7">Getränk</p></div>
-        </div>
+    <div class="reel-kreis" id="reel-kreis">
+      <div class="reel-szene" id="reel-szene" tabindex="0" role="group" aria-roledescription="Karussell" aria-label="Demo-Reels, drehbar mit den Pfeiltasten" aria-describedby="reel-titel">
+        <div class="drehbuehne" aria-hidden="true"><span></span><span></span></div>
+        <div class="reel-ring" id="reel-ring" aria-hidden="true"></div>
       </div>
-      <div class="auswahl">
-        <div class="produkte" id="produkt-auswahl" role="tablist" aria-label="Produkt auswählen">
-          <button type="button" role="tab" id="tab-getraenk" data-demo="getraenk" aria-controls="demo-panel" aria-selected="true">Getränk</button>
-          <button type="button" role="tab" id="tab-kosmetik" data-demo="kosmetik" aria-controls="demo-panel" aria-selected="false" tabindex="-1">Kosmetik</button>
-          <button type="button" role="tab" id="tab-schmuck" data-demo="schmuck" aria-controls="demo-panel" aria-selected="false" tabindex="-1">Schmuck</button>
-        </div>
-        <p class="klein" data-hinweis="Demo mit erfundener Marke." data-hinweis-ki="Demo mit erfundener Marke. Bild und Video KI-generiert.">Demo mit erfundener Marke.</p>
+      <p class="reel-titel" id="reel-titel" aria-live="off"></p>
+      <div class="reel-tasten">
+        <button type="button" class="rund-knopf" id="reel-zurueck" aria-label="Vorheriges Reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="rund-knopf pause-knopf" id="reel-pause" aria-label="Kreis anhalten"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="zeichen-pause" d="M9 6v12M15 6v12"/><path class="zeichen-weiter" d="M8 5l11 7-11 7z"/></svg></button>
+        <button type="button" class="rund-knopf" id="reel-weiter" aria-label="Nächstes Reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button type="button" class="rund-knopf video-schalter" id="reel-video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="zeichen-start" d="M8 5l11 7-11 7z"/><path class="zeichen-ton" d="M4 10v4h3l5 4V6l-5 4z"/><path class="zeichen-stumm" d="M16 9.5l5 5M21 9.5l-5 5"/><path class="zeichen-laut" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/></svg></button>
       </div>
+
+      <!-- Nur ohne JavaScript sichtbar. Dieselben Reels wie in js/reels.js. -->
+      <ul class="reel-reihe" aria-label="Demo-Reels">
+        <li><strong>Demo Limo</strong> Getränk<span style="background-image:url(medien/demo-limo.webp)"></span></li>
+        <li><strong>Demo Skin</strong> Kosmetik<span style="background-image:url(medien/demo-skin.webp)"></span></li>
+        <li><strong>Demo Atelier</strong> Schmuck<span style="background-image:url(medien/demo-atelier.webp)"></span></li>
+      </ul>
+      <p class="reel-hinweis">Demo-Kampagnen mit erfundenen Marken, erstellt mit KI.</p>
     </div>
   </div>
 </section>
@@ -426,6 +420,7 @@
 </footer>
 
 <script src="js/config.js?v=4"></script>
-<script src="js/main.js?v=5"></script>
+<script src="js/main.js?v=6"></script>
+<script src="js/reels.js?v=1"></script>
 </body>
 </html>
