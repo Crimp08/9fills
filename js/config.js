@@ -7,7 +7,7 @@
 window.NEUNFILLS = {
   preise: {
     kampagne: 149,
-    betreuung: 99,
+    betreuung: 49,
     video: 49
   }
 };
