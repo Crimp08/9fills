@@ -20,6 +20,7 @@ const reels = [
   const RUHE = 6000;          // Pause nach der letzten Bedienung
   const TEMPO = 6.5;          // Federung beim Drehen, höher = schneller
   const NEIGUNG = 8;          // Grad, Blick von oben
+  const GLEITZEIT = 1100;     // Millisekunden, die das Reel ins Handy gleitet
   const FLUG_AM_HANDY = true; // false: am Handy blendet das Reel nur ein, falls der Übergang ruckelt
   const SCHWELLE = 6;         // Pixel, ab denen aus Tippen ein Ziehen wird
 
@@ -434,6 +435,11 @@ const reels = [
   let feedVideo = null;
   let feedSichtbar = false;
   let scrollBild = 0;
+  let imHandy = false;
+  let anteil = 0;             // 0 im Kreis, 1 im Handy
+  let startY = 0;
+  let gleitBild = 0;
+  let gleitZeit = 0;
 
   function setzeFeedReel(reel) {
     document.getElementById("feed-initiale").textContent = reel.name.replace("Demo ", "").charAt(0);
@@ -485,50 +491,82 @@ const reels = [
     });
   }
 
+  // Losgleiten erst, wenn das Handy mittig unter der Kopfzeile steht und der Kreis weg ist. Zurück in den Kreis erst deutlich weiter oben.
   function messeStrecke() {
     const s = szene.getBoundingClientRect();
     const p = platz.getBoundingClientRect();
+    const h = platz.parentElement.getBoundingClientRect();
     const breite = karten[0].el.offsetWidth;
     const hoehe = window.innerHeight;
-    const vonY = s.top + window.scrollY + breite * 1.12;     // Mitte der vorderen Karte
-    const nachY = p.top + window.scrollY + p.height / 2;
-    const start = Math.max(16, vonY - hoehe * 0.42);
+    const oben = window.scrollY;
+    const kopf = document.querySelector(".kopf").offsetHeight;
+    const los = h.top + oben + h.height / 2 - (hoehe + kopf) / 2;
     strecke = {
       x: s.left + s.width / 2 - (p.left + p.width / 2),
-      y: vonY - nachY,
+      vonY: s.top + oben + breite * 1.12,                    // Mitte der vorderen Karte
+      nachY: p.top + oben + p.height / 2,
+      halbe: p.height / 2,
       groesse: breite / p.width,
-      start: start,
-      ende: Math.max(start + 200, nachY - hoehe * 0.55)
+      los: los,
+      zurueck: los - hoehe * 0.25,
+      ende: h.bottom + oben
     };
-    fliege();
+    pruefeScroll();
   }
 
-  function fliege() {
-    scrollBild = 0;
-    if (!strecke) return;
-    const roh = (window.scrollY - strecke.start) / (strecke.ende - strecke.start);
-    const anteil = Math.max(0, Math.min(1, roh));
-    const einfach = wenigBewegung.matches || (schmal.matches && !FLUG_AM_HANDY);
+  function zeichneFlug() {
     const weich = anteil * anteil * (3 - 2 * anteil);
     const rest = 1 - weich;
-
-    if (einfach) {
+    if (wenigBewegung.matches || (schmal.matches && !FLUG_AM_HANDY)) {
       feedReel.style.transform = "none";
       feedReel.style.opacity = wenigBewegung.matches ? 1 : weich.toFixed(3);
-    } else {
-      const kippen = -8 * rest + 28 * Math.sin(Math.PI * weich);
-      feedReel.style.opacity = 1;
-      feedReel.style.transform = anteil === 1 ? "none" :
-        "translate(" + strecke.x * rest + "px," + strecke.y * rest + "px) perspective(1400px) rotateX(" + kippen + "deg) scale(" + (1 + (strecke.groesse - 1) * rest) + ")";
+      return;
     }
-    const los = anteil > 0 && !einfach;
-    feedReel.classList.toggle("wartet-im-kreis", anteil === 0 && !einfach);
-    if (los !== unterwegs) {
-      unterwegs = los;
-      ring.classList.toggle("ist-leer", los);
-      sichtbarkeit();
+    const kippen = -8 * rest + 22 * Math.sin(Math.PI * weich);
+    feedReel.style.opacity = 1;
+    feedReel.style.transform = anteil === 1 ? "none" :
+      "translate(" + strecke.x * rest + "px," + (startY - strecke.nachY) * rest + "px) perspective(1400px) rotateX(" + kippen + "deg) scale(" + (1 + (strecke.groesse - 1) * rest) + ")";
+  }
+
+  function setzeUnterwegs() {
+    const einfach = wenigBewegung.matches || (schmal.matches && !FLUG_AM_HANDY);
+    const weg = anteil > 0 && !einfach;
+    feedReel.classList.toggle("wartet-im-kreis", anteil === 0 && !wenigBewegung.matches);
+    if (weg === unterwegs) return;
+    unterwegs = weg;
+    ring.classList.toggle("ist-leer", weg);
+    sichtbarkeit();
+  }
+
+  function gleite(zeit) {
+    const dauer = Math.min(zeit - gleitZeit, 50) / GLEITZEIT;
+    gleitZeit = zeit;
+    anteil = imHandy ? Math.min(1, anteil + dauer) : Math.max(0, anteil - dauer);
+    zeichneFlug();
+    setzeUnterwegs();
+    gleitBild = anteil === (imHandy ? 1 : 0) ? 0 : requestAnimationFrame(gleite);
+  }
+
+  function pruefeScroll() {
+    scrollBild = 0;
+    if (!strecke) return;
+    const y = window.scrollY;
+    const neu = imHandy ? y > strecke.zurueck : y >= strecke.los;
+    if (neu !== imHandy) {
+      imHandy = neu;
+      // Ist der Kreis schon aus dem Bild, startet das Reel direkt über dem Bildschirmrand.
+      if (neu && anteil === 0) startY = Math.max(strecke.vonY, y - strecke.halbe);
+      if (!neu && anteil === 1) startY = strecke.vonY;
+      if (!gleitBild) {
+        gleitZeit = performance.now();
+        gleitBild = requestAnimationFrame(gleite);
+      }
     }
-    const sehen = anteil > 0 && window.scrollY < strecke.ende + window.innerHeight;
+    if (!gleitBild) {
+      zeichneFlug();
+      setzeUnterwegs();
+    }
+    const sehen = (imHandy || wenigBewegung.matches) && y > strecke.zurueck && y < strecke.ende;
     if (sehen !== feedSichtbar) {
       feedSichtbar = sehen;
       if (sehen) spieleFeed(false);
@@ -538,7 +576,7 @@ const reels = [
 
   feedStart.addEventListener("click", function () { spieleFeed(true); });
   window.addEventListener("scroll", function () {
-    if (!scrollBild) scrollBild = requestAnimationFrame(fliege);
+    if (!scrollBild) scrollBild = requestAnimationFrame(pruefeScroll);
   }, { passive: true });
 
   messen();
