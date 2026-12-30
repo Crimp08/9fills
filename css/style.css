@@ -12,12 +12,6 @@
   --auf-akzent: #0B0B0D; /* Text auf dem Akzent, immer dunkel */
 }
 
-/* Alternative zum Ausprobieren mit ?farbe=lila, vor dem Livegang entfernen */
-:root[data-farbe="lila"] {
-  --bg: #0C0814;
-  --akzent: #A78BFA;
-}
-
 @font-face {
   font-family: "Archivo";
   src: url("../assets/fonts/archivo-variable.woff2") format("woff2");
