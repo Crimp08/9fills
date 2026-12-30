@@ -2,838 +2,430 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>9fills — KI-Fotoveredelung & Social-Media-Videos für Autohäuser</title>
-<meta name="description" content="9fills veredelt Fahrzeugfotos aus deinem Bestand mit KI und produziert KI-Werbevideos für deine Topfahrzeuge — professionell, planbar, aus einer Hand.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9fills | Fertige Werbekampagnen für dein Produkt</title>
+<meta name="description" content="Du schickst Fotos von deinem Produkt. In 7 Tagen bekommst du Videos, Bilder und Texte für Instagram und Facebook, fertig zum Hochladen und zum Festpreis.">
 <link rel="canonical" href="https://9fills.de/">
 <meta name="robots" content="index, follow">
-<meta name="language" content="de">
-<meta name="author" content="9fills">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="format-detection" content="telephone=no">
 
-<!-- Open Graph / Facebook, LinkedIn, WhatsApp -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="9fills">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://9fills.de/">
-<meta property="og:title" content="9fills — KI-Fotoveredelung & KI-Werbevideos für Autohäuser">
-<meta property="og:description" content="9fills veredelt Fahrzeugfotos aus deinem Bestand mit KI und produziert KI-Werbevideos für deine Topfahrzeuge — professionell, planbar, aus einer Hand.">
-<meta property="og:image" content="https://9fills.de/assets/9fills-social-share.jpg">
+<meta property="og:title" content="9fills | Fertige Werbekampagnen für dein Produkt">
+<meta property="og:description" content="Du schickst Fotos von deinem Produkt. In 7 Tagen bekommst du Videos, Bilder und Texte für Instagram und Facebook, fertig zum Hochladen und zum Festpreis.">
+<meta property="og:image" content="https://9fills.de/assets/9fills-vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="9fills — KI-Fotoveredelung & KI-Werbevideos für Autohäuser">
-
-<!-- Twitter/X Card -->
+<meta property="og:image:alt" content="9fills: Fertige Werbekampagnen für dein Produkt.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="9fills — KI-Fotoveredelung & KI-Werbevideos für Autohäuser">
-<meta name="twitter:description" content="9fills veredelt Fahrzeugfotos aus deinem Bestand mit KI und produziert KI-Werbevideos für deine Topfahrzeuge — professionell, planbar, aus einer Hand.">
-<meta name="twitter:image" content="https://9fills.de/assets/9fills-social-share.jpg">
 
 <link rel="icon" type="image/svg+xml" href="assets/9fills-favicon.svg">
-<!-- TODO: PNG-Fallback fürs Favicon ergänzen (nicht alle Clients unterstützen SVG-Favicons) -->
-<link rel="stylesheet" href="css/style.css?v=11">
-<link rel="stylesheet" href="css/black-week.css?v=1">
-
-<!-- Strukturierte Daten für Suchmaschinen (schema.org) -->
+<link rel="apple-touch-icon" href="assets/9fills-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=13">
+<script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "ProfessionalService",
   "name": "9fills",
   "url": "https://9fills.de/",
-  "logo": "https://9fills.de/assets/9fills-logo-combined-inter.svg",
-  "description": "9fills produziert KI-Fotoveredelung und KI-Werbevideos für den Fahrzeugbestand von Autohäusern und Fahrzeughändlern.",
+  "logo": "https://9fills.de/assets/9fills-logo.svg",
+  "image": "https://9fills.de/assets/9fills-vorschau.png",
+  "description": "9fills erstellt fertige Werbekampagnen für Instagram und Facebook für Unternehmen mit eigenem Produkt: Videos, Bilder und Texte, fertig zum Hochladen.",
   "email": "kontakt@9fills.de",
-  "areaServed": "DE",
-  "knowsAbout": ["KI-Fotoveredelung", "KI-Werbevideos", "Fahrzeugfotos", "Fahrzeugvideos", "Autohaus-Marketing", "Gebrauchtwagen-Marketing", "Social-Media-Marketing für Autohäuser"]
+  "telephone": "+4917680061752",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hohenstaufenstraße 54",
+    "postalCode": "72768",
+    "addressLocality": "Reutlingen",
+    "addressCountry": "DE"
+  },
+  "areaServed": "DE"
 }
 </script>
-
-
 </head>
 <body>
-<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
 
-<!-- Black Week: Leiste (läuft am 30.11.2026 um 23:59 Uhr automatisch ab, siehe js/black-week.js) -->
-<div class="bw-bar" id="bw-bar" role="region" aria-label="Black-Week-Angebot" hidden>
-  <div class="bw-bar-inner">
-    <p class="bw-bar-text bw-bar-long"><strong>BLACK WEEK:</strong> 5 Fahrzeuge für 59 € + Werbevideo gratis – nur bis 30.11.</p>
-    <a class="bw-bar-link bw-bar-link--long" href="#black-week">Jetzt sichern →</a>
-    <a class="bw-bar-short" href="#black-week"><strong>Black Week:</strong> 5 Autos 59 € + Video gratis →</a>
-  </div>
-  <button type="button" class="bw-bar-close" id="bw-bar-close" aria-label="Black-Week-Hinweis schließen">×</button>
-</div>
-
-<header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo" aria-label="9fills — zur Startseite">
-      <img src="assets/9fills-logo-combined-inter.svg" alt="9fills" width="160" height="40">
-    </a>
-    <div class="nav-wrap">
-      <nav class="main-nav" aria-label="Hauptnavigation">
-        <ul>
-          <li><a href="#loesung">Fotos</a></li>
-          <li><a href="#werbevideos">Videos</a></li>
+<header class="kopf">
+  <div class="breite kopf-innen">
+    <a href="#inhalt" class="logo" aria-label="9fills, zur Startseite">9fills</a>
+    <nav class="kopf-nav" aria-label="Hauptnavigation">
+      <ul>
+          <li><a href="#beispiele">Beispiele</a></li>
+          <li><a href="#ablauf">Ablauf</a></li>
           <li><a href="#preise">Preise</a></li>
-        </ul>
-      </nav>
-      <a href="#kontakt" class="btn header-cta">Kontakt aufnehmen</a>
-      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+          <li><a href="#fragen">Fragen</a></li>
+      </ul>
+    </nav>
+    <a href="#kontakt" class="knopf">Kampagne anfragen</a>
+    <button type="button" class="menu-knopf" id="menu-knopf" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span><span></span></button>
   </div>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Menü">
-    <div class="menu-inner">
-      <p class="mono-label menu-label">Leistungen</p>
+  <nav class="menu" id="menu" aria-label="Menü" hidden>
+    <div class="breite">
       <ul>
-        <li><a href="#loesung">Fotoveredelung</a></li>
-        <li><a href="#preise">Foto-Preise</a></li>
-        <li><a href="#werbevideos">Social-Media-Videos</a></li>
-        <li><a href="#video-preise">Video-Preise</a></li>
-        <li><a href="#flex-cards">Flex Card für Neuzugänge</a></li>
-        <li><a href="#beispielfoto">Kostenloses Beispiel</a></li>
+          <li><a href="#beispiele">Beispiele</a></li>
+          <li><a href="#ablauf">Ablauf</a></li>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#fragen">Fragen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
       </ul>
-      <p class="mono-label menu-label">Mehr erfahren</p>
-      <ul>
-        <li><a href="ablauf.html">So läuft's ab</a></li>
-        <li><a href="faq.html">Häufige Fragen</a></li>
-        <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-      <p class="menu-legal"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
     </div>
   </nav>
 </header>
 
-<main id="main">
-
-  <!-- 1. Hero -->
-  <section class="hero">
-    <div class="container">
-      <p class="mono-label eyebrow">9F_001 / FÜR GEBRAUCHTWAGENHÄNDLER</p>
-      <h1>Deine Autos sind top. Sind das deine Fotos auch?</h1>
-      <p class="lede">
-        Wir tauschen den Hintergrund deiner Inseratsfotos gegen saubere
-        Studio- und Außenaufnahmen. Am Fahrzeug selbst ändern wir nichts.
-      </p>
-      <div class="hero-actions">
-        <a href="mailto:kontakt@9fills.de?subject=Kostenloses%20Beispielfoto" class="btn btn-primary">Schick mir ein Foto – du bekommst es kostenlos zurück</a>
+<main id="inhalt">
+<section class="start" aria-labelledby="start-titel">
+  <div class="breite start-raster">
+    <div class="start-text">
+      <h1 id="start-titel"><span>Dein Produkt.</span> <span>Als fertige Werbe&shy;kampagne.</span></h1>
+      <p class="einleitung">Du schickst uns Fotos von deinem Produkt. In 7 Tagen bekommst du fertige Videos, Bilder und Texte in den Formaten, die auf Instagram und Facebook gerade laufen. Du lädst sie nur noch hoch. Mit KI, deshalb ohne Drehtag und zum Festpreis.</p>
+      <div class="start-aktionen">
+        <a href="#kontakt" class="knopf">Kampagne anfragen</a>
+        <a href="#preise" class="textlink">Was es kostet</a>
       </div>
-      <p class="hero-secondary-link">
-        <a href="#preise">Was das kostet</a>
-      </p>
-      <a href="#werbevideos" class="hero-video-teaser">
-        <span class="hvt-thumb"><video src="assets/videos/g63-jetzt-im-bestand.mp4" poster="assets/videos/posters/g63-jetzt-im-bestand.jpg" autoplay muted loop playsinline></video></span>
-        <span class="hvt-text"><span class="mono-label">Auch neu bei 9fills</span><strong>Social-Media-Videos für Instagram &amp; TikTok</strong><span class="hvt-sub">Einfach hochladen – fertig.</span></span>
-        <span class="hvt-arrow" aria-hidden="true">→</span>
-      </a>
+      <p class="klein">7 Tage ab dem Zeitpunkt, an dem deine Fotos da sind.</p>
+    </div>
 
-      <div class="stat-grid">
-        <div class="stat-badge">
-          <p class="value">Neu &amp; Gebraucht</p>
-          <p class="mono-label label">FÜR JEDES FAHRZEUG IM BESTAND</p>
+    <div class="buehne" id="buehne">
+      <div class="verwandlung" id="demo-panel" role="tabpanel" aria-labelledby="tab-getraenk" tabindex="0">
+        <div class="anzeige">
+          <span class="schild">Deine Anzeige</span>
+          <div class="handy">
+            <div class="handy-kopf">
+              <span class="handy-bild" data-feld="initiale" aria-hidden="true">L</span>
+              <div><span class="handy-marke" data-feld="marke">Demo Limo</span><span class="handy-art">Anzeige</span></div>
+            </div>
+            <div class="kachel kachel-video kachel-oben" data-datei="video-1"><p class="kachel-text" style="--n:8">Schmeckt nach Sommer. Auch im Januar.</p></div>
+            <p class="handy-text" data-feld="text">Schmeckt nach Sommer. Auch im Januar.</p>
+            <span class="handy-knopf" data-feld="button">Jetzt probieren</span>
+          </div>
         </div>
-        <div class="stat-badge">
-          <p class="value">100%</p>
-          <p class="mono-label label">KI-GESTÜTZT</p>
+        <div class="foto">
+          <span class="schild">Dein Foto</span>
+          <div class="kachel kachel-foto" data-datei="foto"><p class="kachel-text" style="--n:7">Getränk</p></div>
         </div>
-        <div class="stat-badge">
-          <p class="value">Fair</p>
-          <p class="mono-label label">TRANSPARENTE PREISE</p>
+      </div>
+      <div class="auswahl">
+        <div class="produkte" id="produkt-auswahl" role="tablist" aria-label="Produkt auswählen">
+          <button type="button" role="tab" id="tab-getraenk" data-demo="getraenk" aria-controls="demo-panel" aria-selected="true">Getränk</button>
+          <button type="button" role="tab" id="tab-kosmetik" data-demo="kosmetik" aria-controls="demo-panel" aria-selected="false" tabindex="-1">Kosmetik</button>
+          <button type="button" role="tab" id="tab-schmuck" data-demo="schmuck" aria-controls="demo-panel" aria-selected="false" tabindex="-1">Schmuck</button>
         </div>
-        <div class="stat-badge">
-          <p class="value">Persönlich</p>
-          <p class="mono-label label">DIREKTER DRAHT ZUM TEAM</p>
-        </div>
+        <p class="klein" data-hinweis="Demo mit erfundener Marke." data-hinweis-ki="Demo mit erfundener Marke. Bild und Video KI-generiert.">Demo mit erfundener Marke.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Mini-Vergleich (schneller erster Eindruck) -->
-  <section class="mini-compare" aria-label="Bildvergleich">
-    <div class="container">
-      <p class="mini-compare-line">Entscheide selbst, was besser aussieht.</p>
-      <div class="mini-compare-grid">
-        <div class="mini-compare-slot">
-          <img class="mini-compare-img" src="assets/vergleich-mini-hof.webp" alt="Fahrzeug auf dem Hof fotografiert, unbearbeitet" loading="lazy" onerror="this.classList.add('is-missing')">
-        </div>
-        <div class="mini-compare-slot">
-          <img class="mini-compare-img" src="assets/vergleich-mini-bearbeitet.webp" alt="Dasselbe Fahrzeug mit bearbeitetem Hintergrund" loading="lazy" onerror="this.classList.add('is-missing')">
-        </div>
+<section class="paket" id="paket" aria-labelledby="paket-titel">
+  <div class="breite">
+    <h2 id="paket-titel">Ein Produkt. Alles, was die Kampagne braucht.</h2>
+    <p class="einleitung">Ein Video allein ist noch keine Werbung. Deshalb bekommst du das ganze Paket.</p>
+
+    <div class="lieferung">
+      <div class="lieferung-marke">
+        <strong data-feld="marke">Demo Atelier</strong>
+        <span class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</span>
       </div>
-    </div>
-  </section>
-
-  <!-- 3. Vergleich -->
-  <section class="section" id="loesung" aria-labelledby="loesung-heading">
-    <div class="container">
-      <p class="mono-label eyebrow">9F_002 / FOTOVEREDELUNG</p>
-      <h2 id="loesung-heading" style="margin-top:24px; max-width:640px;">Der Käufer entscheidet beim Scrollen. Nicht im Inserat.</h2>
-
-      <div class="phone-mockup">
-        <div class="phone-mockup-notch" aria-hidden="true"></div>
-        <div class="phone-mockup-bar">
-          <span>Inserat</span>
-          <div class="phone-mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-        </div>
-        <div class="compare-slider">
-          <div class="compare-slider-media">
-            <img class="compare-img compare-img--before" src="assets/images/fotoveredelung-vorher.jpg" alt="Vorher: Fahrzeug auf dem Gebrauchtwagenhof, Himmel und andere Autos im Hintergrund" loading="lazy">
-            <img class="compare-img compare-img--after" src="assets/images/fotoveredelung-nachher.jpg" alt="Nachher: gleiches Fahrzeug, gleicher Zustand, freigestellt vor Studio-Hintergrund" loading="lazy">
-            <div class="compare-slider-handle" aria-hidden="true">
-              <span class="compare-slider-handle-arrows">◂ ▸</span>
-            </div>
-          </div>
-          <input type="range" class="compare-slider-range" min="0" max="100" value="50" aria-label="Regler bewegen, um zwischen dem Inserat heute und morgen zu wechseln">
-        </div>
-        <p class="compare-slider-caption mono-label">So könnte dein Inserat morgen aussehen</p>
-        <div class="phone-mockup-feed-line" aria-hidden="true"></div>
-        <div class="phone-mockup-feed-line phone-mockup-feed-line--short" aria-hidden="true"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Hintergründe -->
-  <section class="section--alt" id="hintergruende" aria-labelledby="hintergruende-heading">
-    <div class="container section">
-      <p class="mono-label eyebrow">9F_003 / HINTERGRÜNDE</p>
-      <h2 id="hintergruende-heading" style="margin-top:24px; max-width:640px;">Dein Auto. Viele Möglichkeiten.</h2>
-      <p class="lede" style="margin-top:16px; max-width:560px;">
-        Du entscheidest, welcher Hintergrund zu deinem Bestand und deinen
-        Inseraten passt.
-      </p>
-
-      <div class="background-grid">
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-studio-weiss.webp" alt="Fahrzeug vor weißem Studio-Hintergrund" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Studio Weiß</p>
-        </div>
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-studio-grau.webp" alt="Fahrzeug vor hellgrauem Studio-Hintergrund" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Studio Grau</p>
-        </div>
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-showroom.webp" alt="Fahrzeug in einer Showroom-Umgebung mit Glas und Beton" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Showroom</p>
-        </div>
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-studio-schwarz.webp" alt="Fahrzeug vor schwarzem Studio-Hintergrund" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Studio Schwarz</p>
-        </div>
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-farbverlauf.webp" alt="Fahrzeug vor blaugrauem Verlaufshintergrund" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Farbverlauf</p>
-        </div>
-        <div class="background-card">
-          <img class="background-img" src="assets/hintergrund-praesentation.webp" alt="Fahrzeug auf Drehteller im weißen Studio" loading="lazy" onerror="this.classList.add('is-missing')">
-          <p class="mono-label background-caption">Präsentation</p>
-        </div>
-      </div>
-
-      <p class="note background-custom-note">
-        Du hast einen eigenen Wunsch für den Hintergrund? Auch das machen
-        wir möglich.
-      </p>
-    </div>
-  </section>
-
-  <!-- 7. Die Delle -->
-  <section class="section--alt" id="delle" aria-labelledby="delle-heading">
-    <div class="container section">
-      <p class="mono-label eyebrow">9F_004 / VERTRAUEN</p>
-      <h2 id="delle-heading" style="margin-top:24px; max-width:640px;">Wir retuschieren nichts am Auto. Auch nicht die Delle.</h2>
-      <p class="lede" style="margin-top:16px; max-width:620px;">
-        Sieh dir die Stoßstange an. Die Delle ist im bearbeiteten Bild noch
-        da – genau wie am echten Fahrzeug. Wir tauschen ausschließlich
-        Hintergrund und Licht. Kratzer, Dellen, Felgenschäden und
-        Nachlackierungen bleiben sichtbar. So steht kein Käufer bei dir auf
-        dem Hof und ist enttäuscht.
-      </p>
-
-      <div class="delle-grid">
-        <div class="delle-slot">
-          <img class="delle-img" src="assets/delle-vorher.webp" alt="Vorher: Fahrzeug mit sichtbarer Delle in der Stoßstange, auf dem Gebrauchtwagenhof" loading="lazy" onerror="this.classList.add('is-missing')">
-          <span class="delle-marker" aria-hidden="true"></span>
-        </div>
-        <div class="delle-slot">
-          <img class="delle-img" src="assets/delle-nachher.webp" alt="Nachher: gleiches Fahrzeug, Studio-Hintergrund, Delle in der Stoßstange weiterhin sichtbar" loading="lazy" onerror="this.classList.add('is-missing')">
-          <span class="delle-marker" aria-hidden="true"></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. Problem -->
-  <section class="section--alt" aria-labelledby="problem-heading">
-    <div class="container section">
-      <p class="mono-label eyebrow">9F_005 / DAS PROBLEM</p>
-      <h2 id="problem-heading" style="margin-top:24px; max-width:640px;">Handyfotos vom Hof verkaufen langsamer, als es müsste — und ein Video pro Fahrzeug ist kaum wirtschaftlich.</h2>
-
-      <div class="usp-grid">
-        <div class="usp-card">
-          <h3>Handyfotos wirken unprofessionell</h3>
-          <p>Ein Foto mit Hof, Zaun oder anderen Fahrzeugen im Hintergrund schreckt eher ab, als dass es überzeugt — Interessenten scrollen weiter.</p>
-        </div>
-        <div class="usp-card">
-          <h3>Ein Kamera-Team pro Fahrzeug ist unrealistisch</h3>
-          <p>Bei laufendem Ein- und Verkauf lohnt sich kein klassischer Video-Dreh für jeden einzelnen Wagen — zu teuer, zu langsam.</p>
-        </div>
-        <div class="usp-card">
-          <h3>Der Bestand ändert sich laufend</h3>
-          <p>Neue Fahrzeuge kommen, andere werden verkauft — Werbematerial muss ständig aktuell gehalten werden, ohne dass jedes Mal ein neuer Dreh oder Shooting nötig ist.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Black Week: Aktionsblock (läuft am 30.11.2026 um 23:59 Uhr automatisch ab, siehe js/black-week.js) -->
-  <section class="bw-section" id="black-week" aria-labelledby="bw-heading" hidden>
-    <div class="container">
-      <div class="bw-card">
-        <div class="bw-main">
-          <span class="bw-badge">Black Week</span>
-          <h2 class="bw-title" id="bw-heading">Black Week bei 9fills</h2>
-          <div class="bw-price">
-            <span class="bw-price-label">5 Fahrzeuge KI-veredelt für</span>
-            <span class="bw-price-new">59 €</span>
-            <span class="bw-price-old">statt <s>95 €</s></span>
-          </div>
-          <ul class="bw-features">
-            <li>
-              <svg class="bw-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12.5" r="3.5" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 6l1.2-2h4.6l1.2 2" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-              <span><strong>5 Fahrzeuge KI-veredelt</strong> – deine Fotos im Studio-Look</span>
-            </li>
-            <li>
-              <svg class="bw-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M16 10l5-3v10l-5-3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-              <span><strong>+ 1 KI-Werbevideo gratis dazu</strong> – fertig mit „Black Week Angebot“-Endtext, direkt zum Posten für dein eigenes Black-Friday-Angebot</span>
-            </li>
-            <li>
-              <svg class="bw-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Kein Abo, keine Vertragsbindung</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="bw-aside">
-          <p class="bw-aside-label">Aktion endet in</p>
-          <div class="bw-countdown" role="timer" aria-label="Verbleibende Zeit bis zum Ende der Black-Week-Aktion">
-            <div class="bw-cd-box"><span class="bw-cd-num" id="bw-cd-tage">–</span><span class="bw-cd-unit">Tage</span></div>
-            <div class="bw-cd-box"><span class="bw-cd-num" id="bw-cd-std">–</span><span class="bw-cd-unit">Std</span></div>
-            <div class="bw-cd-box"><span class="bw-cd-num" id="bw-cd-min">–</span><span class="bw-cd-unit">Min</span></div>
-            <div class="bw-cd-box"><span class="bw-cd-num" id="bw-cd-sek">–</span><span class="bw-cd-unit">Sek</span></div>
-          </div>
-          <p class="bw-deadline">Gültig bis Montag, 30.11.2026, 23:59 Uhr</p>
-          <a href="#kontakt" class="bw-cta" data-bw-cta>Aktion sichern</a>
-          <p class="bw-cta-note">Kein Abo · keine Vertragsbindung</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10. Preise -->
-  <section class="section" id="preise" aria-labelledby="preise-heading">
-    <div class="container">
-      <p class="mono-label eyebrow">9F_006 / FOTO-PREISE</p>
-      <h2 id="preise-heading" style="margin-top:24px; max-width:640px;">Einmal deinen kompletten Bestand — danach zahlst du nur noch für Neuzugänge.</h2>
-      <p class="lede" style="margin-top:16px; max-width:620px;">
-        Kein Abo, keine Kündigung. Du startest mit einer Bestandsaufnahme
-        deiner vorhandenen Fotos — kein Termin nötig — und nutzt danach
-        eine 9fills Flex Card für alle Autos, die neu dazukommen.
-      </p>
-
-      <!-- Schritt 1: Bestandsaufnahme -->
-      <div class="price-step1">
-        <div class="price-step1-main">
-          <p class="mono-label">Schritt 1</p>
-          <h3 style="margin-top:12px;">Der Start: deine Bestandsaufnahme</h3>
-          <p class="pricing-desc" style="margin-top:12px; max-width:460px;">
-            Du schickst uns die aktuellen Fotos deines gesamten Bestands.
-            Wir setzen jedes Fahrzeug vor einen einheitlichen
-            Studio-Look — fertig für deine Inserate.
-          </p>
-          <p class="pricing-desc" style="margin-top:12px; max-width:460px;">
-            Keine neuen Fotos nötig — die Bilder, die du sowieso schon auf
-            mobile.de, AutoScout24 oder deinen anderen Plattformen hast,
-            reichen aus.
-          </p>
-          <ul class="pricing-features" style="margin-top:28px;">
-            <li>Alle vorhandenen Außenfotos eines Fahrzeugs werden bearbeitet — ohne Obergrenze —, dazu veredeln wir auch deine Innenraumfotos</li>
-            <li>Inklusive: ein KI-Werbevideo von deinem stärksten Auto — kostenlos</li>
-            <li>Neuzugänge schickst du danach genauso einfach per E-Mail nach</li>
-            <li>Dein Look gehört dir: Den Hintergrund, den wir für deinen Hof gestalten, bekommt kein anderer Händler.</li>
-            <li>Deine Fotos und dein Video in maximal 48 Stunden, nachdem wir deine Bilder erhalten haben</li>
-          </ul>
-        </div>
-        <div class="price-step1-aside">
-          <div class="pricing-price">
-            <span class="amount">19 € pro Fahrzeug</span>
-          </div>
-          <p class="pricing-videos-hint">ab dem 20. Fahrzeug nur noch 15 €</p>
-          <p class="price-example-line">Beispiel: <strong id="bestand-beispiel-count">25</strong> Fahrzeuge = <strong id="bestand-beispiel-total">451 €</strong></p>
-          <a href="#kontakt" class="btn btn-primary btn-block" style="margin-top:24px;" data-preis-cta="bestandsaufnahme">Bestandsaufnahme anfragen</a>
-        </div>
-      </div>
-
-      <p class="note price-vat-note">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
-    </div>
-  </section>
-
-  <!-- Social-Media-Videos inkl. Preise -->
-  <section class="sm-section" id="werbevideos" aria-labelledby="werbevideos-heading">
-    <div class="container section">
-      <p class="mono-label eyebrow">9F_007 / SOCIAL-MEDIA-VIDEOS</p>
-      <h2 id="werbevideos-heading" style="margin-top:24px; max-width:720px;">Einfach hochladen. Um dein Social Media ist sich gekümmert.</h2>
-      <p class="lede" style="margin-top:16px; max-width:600px;">
-        Du schickst uns ein paar Fotos per E-Mail. In maximal 48 Stunden bekommst du ein fertiges
-        Video im Hochformat – mit Musik, Text und Caption. Du postest es nur noch.
-      </p>
-      <div class="chip-row"><span class="chip">Instagram Reels</span><span class="chip">TikTok</span><span class="chip">Facebook</span><span class="chip">YouTube Shorts</span><span class="chip">WhatsApp-Status</span></div>
-
-      <div class="sm-phones">
-        <div class="sm-phone">
-          <div class="placeholder-card placeholder-card--vertical placeholder-card--video sm-phone-screen">
-            <video src="assets/videos/g63-jetzt-im-bestand.mp4" poster="assets/videos/posters/g63-jetzt-im-bestand.jpg" preload="none" autoplay muted loop playsinline></video>
-            
-            <div class="sm-ui" aria-hidden="true">
-              <div class="sm-ui-top"><span>Reels</span></div>
-              <div class="sm-ui-side"><span>♥</span><span>💬</span><span>↗</span></div>
-              <div class="sm-ui-bottom"><strong>@dein_autohaus</strong></div>
-            </div>
-            <button type="button" class="video-fullscreen-btn" aria-label="Video im Vollbild ansehen">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M1 5V1H5M11 1H15V5M15 11V15H11M5 15H1V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>
-          <p class="mono-label sm-phone-label">Mercedes-AMG G 63</p>
-        </div>
-        <div class="sm-phone">
-          <div class="placeholder-card placeholder-card--vertical placeholder-card--video sm-phone-screen sm-phone-screen--landscape">
-            <video src="assets/videos/porsche-jetzt-im-bestand.mp4" poster="assets/videos/posters/porsche-jetzt-im-bestand.jpg" preload="none" autoplay muted loop playsinline></video>
-            <img class="sm-fill" src="assets/videos/posters/porsche-jetzt-im-bestand.jpg" alt="" aria-hidden="true">
-            <div class="sm-ui" aria-hidden="true">
-              <div class="sm-ui-top"><span>Reels</span></div>
-              <div class="sm-ui-side"><span>♥</span><span>💬</span><span>↗</span></div>
-              <div class="sm-ui-bottom"><strong>@dein_autohaus</strong></div>
-            </div>
-            <button type="button" class="video-fullscreen-btn" aria-label="Video im Vollbild ansehen">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M1 5V1H5M11 1H15V5M15 11V15H11M5 15H1V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>
-          <p class="mono-label sm-phone-label">Porsche 911</p>
-        </div>
-      </div>
-
-      <div class="sm-steps">
-        <div class="sm-step"><span class="num">01</span><h3>Fotos schicken</h3><p>4–6 Handyfotos aus verschiedenen Winkeln an kontakt@9fills.de. Kein Dreh, kein Termin.</p></div>
-        <div class="sm-step"><span class="num">02</span><h3>Wir produzieren – in max. 48 Std.</h3><p>Fertiges Video im 9:16-Format mit Musik, Text und Caption-Vorschlag.</p></div>
-        <div class="sm-step sm-step--done"><span class="num">03</span><h3>Du lädst hoch. Fertig.</h3><p>Auf Instagram, TikTok oder Facebook posten – mehr musst du nicht tun.</p></div>
-      </div>
-
-      <!-- Video-Preise -->
-      <div class="sm-pricing" id="video-preise">
-        <p class="mono-label" style="color:#7fa3ff;">Video-Preise</p>
-        <h3 class="sm-pricing-title">Videos auch ohne Fotopaket. Kein Abo.</h3>
-        <div class="vp-grid">
-          <div class="vp-card">
-            <p class="mono-label">Zum Testen</p>
-            <h3>Einzelvideo</h3>
-            <p class="vp-price">49 € <small>/ Video</small></p>
-            <ul><li>1 fertiges Video im 9:16-Format</li><li>Musik, Text &amp; Caption-Vorschlag</li><li>Fertig in maximal 48 Stunden</li></ul>
-            <a href="#kontakt" class="btn btn-block" data-preis-cta="video-einzel">Video anfragen</a>
-          </div>
-          <div class="vp-card vp-card--featured">
-            <span class="vp-badge">Für regelmäßige Posts</span>
-            <p class="mono-label">Video-Flex VF-5</p>
-            <h3>5 Social-Media-Videos</h3>
-            <p class="vp-price">199 € <small>/ 12 Monate gültig</small></p>
-            <p class="vp-save">Du sparst 46 € · knapp 40 € pro Video</p>
-            <ul><li>Etwa ein neues Video alle 2–3 Wochen</li><li>Für jedes Fahrzeug frei einsetzbar</li><li>Kartenstand nach jeder Lieferung per E-Mail</li></ul>
-            <a href="#kontakt" class="btn btn-block" data-preis-cta="video-5">Mit VF-5 starten</a>
-          </div>
-          <div class="vp-card">
-            <p class="mono-label">Video-Flex VF-10</p>
-            <h3>10 Social-Media-Videos</h3>
-            <p class="vp-price">349 € <small>/ 12 Monate gültig</small></p>
-            <p class="vp-save">Du sparst 141 € · knapp 35 € pro Video</p>
-            <ul><li>Jede Woche Content für Instagram &amp; TikTok</li><li>Für jedes Fahrzeug frei einsetzbar</li><li>Restguthaben wandert in die nächste Karte</li></ul>
-            <a href="#kontakt" class="btn btn-block" data-preis-cta="video-10">Mit VF-10 starten</a>
+      <div class="lieferung-raster">
+        <div class="lieferung-block">
+          <p class="posten"><strong>4 Videos</strong> im Hochformat, je bis zu 15 Sekunden, mit Musik und Text: eines zeigt das Produkt groß, eines im Alltag, eines im Stil einer Empfehlung, eines erklärt in wenigen Sekunden den größten Vorteil</p>
+          <div class="reihe-videos">
+            <figure><div class="kachel kachel-video" data-datei="video-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Klein. Fein. Deins.</p></div><figcaption>Das Produkt groß</figcaption></figure>
+            <figure><div class="kachel kachel-video kachel-oben" data-datei="video-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Klein genug für jeden Tag.</p></div><figcaption>Im Alltag</figcaption></figure>
+            <figure><div class="kachel kachel-video" data-datei="video-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:12">Unser Tipp zum Verschenken.</p></div><figcaption>Im Stil einer Empfehlung</figcaption></figure>
+            <figure><div class="kachel kachel-video kachel-oben" data-datei="video-4"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:8">Einmal anlegen. Immer tragen.</p></div><figcaption>Der größte Vorteil</figcaption></figure>
           </div>
         </div>
-        <p class="vp-note">Bei der Foto-Bestandsaufnahme ist ein Video von deinem stärksten Auto gratis dabei.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Flex Cards: Fotos + Videos -->
-  <section class="section flex-section" id="flex-cards" aria-labelledby="flex-heading">
-    <div class="container">
-      <p class="mono-label eyebrow">9F_008 / FLEX CARD</p>
-      <h2 id="flex-heading" style="margin-top:24px; max-width:640px;">Neuzugänge und Videos – mit einer Karte.</h2>
-      <p class="lede" style="margin-top:16px; max-width:620px;">
-        Nach deiner Bestandsaufnahme schickst du neue Autos einfach per E-Mail.
-        Fotos und Videos buchen wir von deiner 9fills Flex Card ab. Kein Abo.
-      </p>
-
-      <!-- Schritt 2: 9fills Flex Card für Neuzugänge -->
-      <div class="price-step2">
-        <p class="mono-label">Schritt 2</p>
-        <h3 style="margin-top:12px; max-width:560px;">Danach: deine 9fills Flex Card für Neuzugänge</h3>
-        <p class="pricing-desc" style="margin-top:12px; max-width:560px;">
-          Neues Auto auf dem Hof? Fotos per E-Mail schicken — wir buchen
-          es von deiner Flex Card ab.
-        </p>
-
-        <div class="card-grid">
-          <!-- 9F-5 -->
-          <div class="card-column">
-            <div class="bank-card bank-card--pearl" id="karte-5" data-card="5" aria-label="9F-5: 5 Neuzugänge, 12 Monate gültig">
-              <div class="bank-card-shine" aria-hidden="true"></div>
-              <div class="bank-card-top">
-                <img class="bank-card-logo" src="assets/9fills-logo-combined-inter.svg" alt="" aria-hidden="true">
-                <span class="bank-card-name">9F-5</span>
-              </div>
-              <div class="bank-card-chip-row">
-                <span class="bank-card-chip" aria-hidden="true"></span>
-                <svg class="bank-card-contactless" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12a8 8 0 0 1 8-8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M7 12a5 5 0 0 1 5-5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M10 12a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <p class="bank-card-content">5 Neuzugänge</p>
-              <div class="bank-card-bottom">
-                <div>
-                  <span class="bank-card-label">Karteninhaber</span>
-                  <span class="bank-card-value">DEIN AUTOHAUS</span>
-                </div>
-                <div>
-                  <span class="bank-card-label">Gültig</span>
-                  <span class="bank-card-value">12 Monate</span>
-                </div>
-              </div>
-            </div>
-            <div class="card-details">
-              <p class="card-regular-price"><span>Einzeln</span> <s>95 €</s><span class="sr-only"> regulär</span></p>
-              <p class="card-price">79 €</p>
-              <p class="card-savings">Du sparst 16 €</p>
-              <a href="#kontakt" class="btn btn-block" data-preis-cta="karte-5">Mit 9F-5 starten</a>
-            </div>
-          </div>
-
-          <!-- 9F-10 (Hauptkarte) -->
-          <div class="card-column card-column--highlighted">
-            <span class="card-badge">Für die meisten Höfe passend</span>
-            <div class="bank-card bank-card--brand bank-card--featured" id="karte-10" data-card="10" aria-label="9F-10: 10 Neuzugänge und 3 KI-Werbevideos, 12 Monate gültig">
-              <div class="bank-card-shine" aria-hidden="true"></div>
-              <div class="bank-card-top">
-                <img class="bank-card-logo" src="assets/9fills-logo-combined-inter.svg" alt="" aria-hidden="true">
-                <span class="bank-card-name">9F-10</span>
-              </div>
-              <div class="bank-card-chip-row">
-                <span class="bank-card-chip" aria-hidden="true"></span>
-                <svg class="bank-card-contactless" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12a8 8 0 0 1 8-8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M7 12a5 5 0 0 1 5-5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M10 12a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <p class="bank-card-content">10 Neuzugänge + 3 Videos</p>
-              <div class="bank-card-bottom">
-                <div>
-                  <span class="bank-card-label">Karteninhaber</span>
-                  <span class="bank-card-value">DEIN AUTOHAUS</span>
-                </div>
-                <div>
-                  <span class="bank-card-label">Gültig</span>
-                  <span class="bank-card-value">12 Monate</span>
-                </div>
-              </div>
-            </div>
-            <div class="card-details">
-              <p class="card-regular-price"><span>Einzeln</span> <s>337 €</s><span class="sr-only"> regulär</span></p>
-              <p class="card-price">249 €</p>
-              <p class="card-savings">Du sparst 88 €</p>
-              <a href="#kontakt" class="btn btn-primary btn-block" data-preis-cta="karte-10">Mit 9F-10 starten</a>
-            </div>
-          </div>
-
-          <!-- 9F-20 -->
-          <div class="card-column">
-            <div class="bank-card bank-card--night" id="karte-20" data-card="20" aria-label="9F-20: 20 Neuzugänge und 6 KI-Werbevideos, 12 Monate gültig">
-              <div class="bank-card-shine" aria-hidden="true"></div>
-              <div class="bank-card-top">
-                <img class="bank-card-logo" src="assets/9fills-logo-combined-inter.svg" alt="" aria-hidden="true">
-                <span class="bank-card-name">9F-20</span>
-              </div>
-              <div class="bank-card-chip-row">
-                <span class="bank-card-chip" aria-hidden="true"></span>
-                <svg class="bank-card-contactless" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12a8 8 0 0 1 8-8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M7 12a5 5 0 0 1 5-5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M10 12a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <p class="bank-card-content">20 Neuzugänge + 6 Videos</p>
-              <div class="bank-card-bottom">
-                <div>
-                  <span class="bank-card-label">Karteninhaber</span>
-                  <span class="bank-card-value">DEIN AUTOHAUS</span>
-                </div>
-                <div>
-                  <span class="bank-card-label">Gültig</span>
-                  <span class="bank-card-value">12 Monate</span>
-                </div>
-              </div>
-            </div>
-            <div class="card-details">
-              <p class="card-regular-price"><span>Einzeln</span> <s>674 €</s><span class="sr-only"> regulär</span></p>
-              <p class="card-price">449 €</p>
-              <p class="card-savings">Du sparst 225 €</p>
-              <a href="#kontakt" class="btn btn-block" data-preis-cta="karte-20">Mit 9F-20 starten</a>
-            </div>
+        <div class="lieferung-block">
+          <p class="posten"><strong>5 Bilder</strong> für Anzeigen im Feed</p>
+          <div class="reihe-bilder">
+            <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Schön genug für den einen.</p></div>
+            <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:11">Jeans oder Abendkleid? Ja.</p></div>
+            <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Ein Ring. Kein Anlass nötig.</p></div>
+            <div class="kachel kachel-oben" data-datei="bild-4"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Für dich. Von dir.</p></div>
+            <div class="kachel" data-datei="bild-5"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:8">Montag darf auch glänzen.</p></div>
           </div>
         </div>
-
-        <div class="card-rules">
-          <ul>
-            <li>12 Monate gültig. Kein Abo — die 9fills Flex Card verlängert sich nicht automatisch.</li>
-            <li>Neue Flex Card vor Ablauf gekauft? Dein Restguthaben kommt mit.</li>
-            <li>Die Videos sind frei einsetzbar — auch für Autos, die schon länger stehen.</li>
-            <li>Ein Neuzugang: bis zu 6 Außenfotos eines Fahrzeugs im Studio-Look. Fotos und Videos in maximal 48 Stunden.</li>
-            <li>Nach jeder Lieferung bekommst du deinen Kartenstand per E-Mail.</li>
-            <li>Die 9fills Flex Card gibt es im Anschluss an deine Bestandsaufnahme — so hat dein ganzer Hof denselben Look.</li>
+        <div class="lieferung-block">
+          <p class="posten"><strong>3 Textvarianten,</strong> damit sich zeigt, was besser ankommt</p>
+          <ul class="varianten">
+            <li><p data-feld="text">Klein genug für jeden Tag. Schön genug für den einen.</p></li>
+            <li><p data-feld="variante-1">Jeans oder Abendkleid? Ja.</p></li>
+            <li><p data-feld="variante-2">Für dich. Von dir. Ohne Anlass.</p></li>
           </ul>
         </div>
       </div>
+      <div class="posten-liste">
+        <p><strong>Fertig zum Hochladen</strong> Wir schicken dir alle Dateien. Du lädst sie selbst bei Instagram und Facebook hoch.</p>
+        <p><strong>Einmal zahlen, fertig</strong> Kein Abo. Und wir brauchen keinen Zugriff auf deine Konten.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <!-- Schritt 3: Eigene 9fills Flex Card -->
-      <div class="price-step3">
-        <h3 style="max-width:560px;">Oder: erstelle deine eigene 9fills Flex Card — perfekt auf dich zugeschnitten</h3>
-        <p class="pricing-desc" style="margin-top:12px; max-width:560px;">
-          Genau so viele Neuzugänge und Videos, wie du brauchst — zum
-          regulären Preis: 19 € pro Fahrzeug, 49 € pro Video. Es gelten
-          dieselben Regeln wie oben.
-        </p>
+<section class="abschnitt formate-abschnitt" id="formate" aria-labelledby="formate-titel">
+  <div class="breite formate-raster">
+    <div>
+      <h2 id="formate-titel">Wir kennen die Formate, die gerade laufen.</h2>
+      <p class="einleitung">Auf Instagram und Facebook ändert sich ständig, was die Leute anschauen. Wir verfolgen das und machen aus den Formaten, die gerade im Trend sind, Videos für dein Produkt.</p>
+    </div>
+    <div>
+      <p class="klein">Zum Beispiel</p>
+      <ul class="formate">
+        <li>Auspacken</li>
+        <li>Ganz nah dran</li>
+        <li>Drei Gründe dafür</li>
+        <li>So benutzt du es</li>
+        <li>Mitten im Alltag</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-        <div class="custom-card-grid">
-          <div class="custom-card-controls">
-            <div class="qty-row">
-              <div>
-                <p class="pricing-videos-hint" style="margin-top:0;">Neuzugänge</p>
-                <p class="note" style="margin-top:4px; font-size:0.85rem; color:var(--color-ink-faint);">19 € pro Fahrzeug</p>
-              </div>
-              <div class="qty-stepper">
-                <button type="button" class="qty-btn" data-qty-action="decrease" data-qty-target="neuzugaenge" aria-label="Weniger Neuzugänge">−</button>
-                <span class="qty-value" id="qty-neuzugaenge">6</span>
-                <button type="button" class="qty-btn" data-qty-action="increase" data-qty-target="neuzugaenge" aria-label="Mehr Neuzugänge">+</button>
-              </div>
-            </div>
-            <div class="qty-row" style="margin-top:20px;">
-              <div>
-                <p class="pricing-videos-hint" style="margin-top:0;">KI-Werbevideos</p>
-                <p class="note" style="margin-top:4px; font-size:0.85rem; color:var(--color-ink-faint);">49 € pro Video</p>
-              </div>
-              <div class="qty-stepper">
-                <button type="button" class="qty-btn" data-qty-action="decrease" data-qty-target="videos" aria-label="Weniger KI-Werbevideos">−</button>
-                <span class="qty-value" id="qty-videos">1</span>
-                <button type="button" class="qty-btn" data-qty-action="increase" data-qty-target="videos" aria-label="Mehr KI-Werbevideos">+</button>
-              </div>
-            </div>
+<section class="abschnitt" id="beispiele" aria-labelledby="beispiele-titel">
+  <div class="breite">
+    <h2 id="beispiele-titel">Drei Demo-Kampagnen zum Anschauen.</h2>
+    <p class="einleitung">Die Marken sind erfunden, die Machart ist echt: So sieht aus, was du von uns bekommst.</p>
 
-            <div class="custom-card-total">
-              <p class="pricing-videos-hint" style="margin-top:0;">Dein Preis</p>
-              <div class="pricing-price" style="margin-top:4px;">
-                <span class="amount" id="custom-card-total">163 €</span>
-              </div>
-              <p class="custom-card-tip" id="custom-card-tip" hidden></p>
-            </div>
-
-            <a href="#kontakt" class="btn btn-primary btn-block" id="custom-card-cta" data-preis-cta="eigene-karte" style="margin-top:24px;">Eigene Flex Card anfragen</a>
+    <article class="beispiel" data-beispiel="getraenk">
+      <div class="beispiel-raster">
+        <div class="kachel kachel-video kachel-gross" data-datei="video-2"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:7">Auch im Januar.</p></div>
+        <div class="beispiel-seite">
+          <div class="beispiel-info">
+            <div><h3 data-feld="marke">Demo Limo</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
+            <p class="beispiel-text" data-feld="text">Schmeckt nach Sommer. Auch im Januar.</p>
+            <span class="beispiel-knopf" data-feld="button">Jetzt probieren</span>
           </div>
-
-          <div class="custom-card-preview">
-            <div class="bank-card bank-card--neutral" aria-hidden="true">
-              <div class="bank-card-shine" aria-hidden="true"></div>
-              <div class="bank-card-top">
-                <img class="bank-card-logo" src="assets/9fills-logo-combined-inter.svg" alt="" aria-hidden="true">
-                <span class="bank-card-name">Flex Card</span>
-              </div>
-              <div class="bank-card-chip-row">
-                <span class="bank-card-chip" aria-hidden="true"></span>
-                <svg class="bank-card-contactless" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12a8 8 0 0 1 8-8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M7 12a5 5 0 0 1 5-5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                  <path d="M10 12a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <p class="bank-card-content" id="custom-card-content">6 Neuzugänge + 1 Video</p>
-              <div class="bank-card-bottom">
-                <div>
-                  <span class="bank-card-label">Karteninhaber</span>
-                  <span class="bank-card-value">DEIN AUTOHAUS</span>
-                </div>
-                <div>
-                  <span class="bank-card-label">Gültig</span>
-                  <span class="bank-card-value">12 Monate</span>
-                </div>
-              </div>
-            </div>
+          <div class="beispiel-bilder">
+            <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:10">Kalt stellen. Aufmachen.</p></div>
+            <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:8">Zitrone, Wasser, Sprudel.</p></div>
+            <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Limo</p><p class="kachel-text" style="--n:8">Schmeckt nach Sommer.</p></div>
           </div>
         </div>
       </div>
+    </article>
 
-      <p class="note price-vat-note">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
-    </div>
-  </section>
-
-  <!-- 9. Kostenloses Beispiel -->
-  <section class="section--alt" id="beispielfoto" aria-labelledby="beispielfoto-heading">
-    <div class="container section">
-      <p class="mono-label eyebrow">9F_009 / KOSTENLOSES BEISPIEL</p>
-      <div class="cta-form-block" style="margin-top:24px;">
-        <h2 id="beispielfoto-heading" style="max-width:520px;">Ein Fahrzeug, kostenlos.</h2>
-        <p class="lede" style="margin-top:16px; font-size:1rem; max-width:520px;">
-          Schick mir ein Foto von einem Auto, das gerade auf deinem Hof
-          steht. Kein Termin, keine Anmeldung, keine Daten. Du bekommst das
-          fertige Bild zurück und kannst es behalten – auch wenn du dich
-          gegen eine Zusammenarbeit entscheidest.
-        </p>
-
-        <div class="hero-actions" style="margin-top:32px;">
-          <a href="mailto:kontakt@9fills.de?subject=Kostenloses%20Beispielfoto" class="btn btn-primary">Foto per E-Mail schicken</a>
-        </div>
-        <p class="note" style="margin-top:16px; font-size:0.85rem; color:var(--color-ink-faint);">
-          An <a href="mailto:kontakt@9fills.de">kontakt@9fills.de</a> – einfach das Foto anhängen.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 12. Kontakt -->
-  <section class="section" id="kontakt" aria-labelledby="kontakt-heading">
-    <div class="container">
-      <p class="mono-label eyebrow">9F_010 / KONTAKT</p>
-      <h2 id="kontakt-heading" style="margin-top:24px; max-width:640px;">Lass uns über deine ersten Fotos und Videos sprechen.</h2>
-      <p class="lede" style="margin-top:16px; max-width:560px;">
-        Schreib uns kurz, um welche Fahrzeuge es geht. Wir melden uns in
-        der Regel innerhalb von 24 Stunden zurück.
-      </p>
-
-      <div class="contact-layout">
-        <div>
-          <form id="contact-form" novalidate>
-            <input type="hidden" name="access_key" value="d79c8712-cd1a-4322-ae8e-49f9805f9264">
-            <input type="hidden" name="subject" value="Neue Anfrage über 9fills.de">
-            <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off">
-            <div class="form-field">
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" required autocomplete="name">
-            </div>
-            <div class="form-field">
-              <label for="email">E-Mail</label>
-              <input id="email" name="email" type="email" required autocomplete="email">
-            </div>
-            <div class="form-field">
-              <label for="paket">Womit möchtest du starten?</label>
-              <select id="paket" name="paket" required>
-                <option value="" disabled selected>Bitte auswählen</option>
-                <option value="bestandsaufnahme">Bestandsaufnahme</option>
-                <option value="karte-5">Bestandsaufnahme + 9F-5</option>
-                <option value="karte-10">Bestandsaufnahme + 9F-10</option>
-                <option value="karte-20">Bestandsaufnahme + 9F-20</option>
-                <option value="eigene-karte">Bestandsaufnahme + eigene Flex Card</option>
-                <option value="nur-videos">Nur Social-Media-Videos</option>
-                <option value="fotos-videos">Fotos + Videos</option>
-                <option value="unsicher">Noch unsicher</option>
-              </select>
-            </div>
-            <div class="form-field">
-              <label for="message">Nachricht</label>
-              <textarea id="message" name="message" required rows="5"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">Nachricht senden</button>
-            <p class="note form-privacy-note">Mit dem Absenden stimmst du unserer <a href="datenschutz.html">Datenschutzerklärung</a> zu.</p>
-          </form>
-
-          <div id="contact-success" class="form-success" role="status" tabindex="-1" hidden>
-            <p class="mono-label">9F_200 / GESENDET</p>
-            <p class="title">Danke für deine Nachricht!</p>
-            <p class="note">Wir melden uns in der Regel innerhalb von 24 Stunden bei dir.</p>
+    <article class="beispiel beispiel-zwei" data-beispiel="kosmetik">
+      <div class="beispiel-raster">
+        <div class="kachel kachel-video kachel-gross kachel-oben" data-datei="video-2"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:6">Eine Creme.</p></div>
+        <div class="beispiel-seite">
+          <div class="beispiel-info">
+            <div><h3 data-feld="marke">Demo Skin</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
+            <p class="beispiel-text" data-feld="text">Eine Creme. Morgens und abends. Mehr brauchst du nicht.</p>
+            <span class="beispiel-knopf" data-feld="button">Zum Shop</span>
+          </div>
+          <div class="beispiel-bilder">
+            <div class="kachel kachel-oben" data-datei="bild-1"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:7">Morgens und abends.</p></div>
+            <div class="kachel" data-datei="bild-2"><p class="kachel-marke">Demo Skin</p><p class="kachel-text" style="--n:8">Mehr brauchst du nicht.</p></div>
           </div>
         </div>
+      </div>
+    </article>
+  </div>
 
-        <aside class="contact-aside" aria-labelledby="direktkontakt-heading">
-          <div>
-            <h3 id="direktkontakt-heading" class="mono-label">Direkter Kontakt</h3>
-            <a href="mailto:kontakt@9fills.de">kontakt@9fills.de</a>
-            <a href="tel:+4917680061752">+49 176 80061752</a>
-            <a href="https://wa.me/4917680061752" target="_blank" rel="noopener">WhatsApp schreiben</a>
+  <article class="beispiel beispiel-voll" data-beispiel="schmuck">
+    <div class="streifen">
+      <div class="kachel kachel-video" data-datei="video-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:5">Klein genug für jeden Tag.</p></div>
+      <div class="kachel kachel-video kachel-oben" data-datei="video-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:12">Unser Tipp zum Verschenken.</p></div>
+      <div class="kachel" data-datei="bild-1"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Schön genug für den einen.</p></div>
+      <div class="kachel kachel-oben" data-datei="bild-2"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:11">Jeans oder Abendkleid? Ja.</p></div>
+      <div class="kachel" data-datei="bild-3"><p class="kachel-marke">Demo Atelier</p><p class="kachel-text" style="--n:6">Ein Ring. Kein Anlass nötig.</p></div>
+    </div>
+    <div class="breite">
+          <div class="beispiel-info">
+            <div><h3 data-feld="marke">Demo Atelier</h3><p class="klein" data-hinweis="Demo mit erfundener Marke" data-hinweis-ki="Demo, KI-generiert">Demo mit erfundener Marke</p></div>
+            <p class="beispiel-text" data-feld="text">Klein genug für jeden Tag. Schön genug für den einen.</p>
+            <span class="beispiel-knopf" data-feld="button">Kollektion ansehen</span>
           </div>
-          <div>
-            <h3 class="mono-label">Erreichbarkeit</h3>
-            <p class="note">Montag – Samstag<br>9:00 – 20:00 Uhr</p>
-          </div>
-        </aside>
+    </div>
+  </article>
+</section>
+
+<section class="abschnitt hell" id="ablauf" aria-labelledby="ablauf-titel">
+  <div class="breite">
+    <h2 id="ablauf-titel">Wir machen die Werbung. Du lädst sie hoch.</h2>
+    <ol class="schritte">
+      <li><h3>Kurz schreiben.</h3><p>Du sagst uns, welches Produkt du bewerben willst, und schickst den Link zu deinem Shop.</p></li>
+      <li><h3>Fotos schicken.</h3><p>Fünf bis zehn Fotos vom Produkt reichen, von allen Seiten und bei gutem Licht. Das Handy genügt.</p></li>
+      <li><h3>Ansehen und freigeben.</h3><p>Du siehst alles vorab. Eine Korrekturrunde ist dabei.</p></li>
+      <li><h3>Selbst hochladen.</h3><p>Wir schicken dir die fertigen Dateien. Du lädst sie auf deinen eigenen Konten bei Instagram und Facebook hoch. Damit ist unser Auftrag erledigt.</p></li>
+    </ol>
+    <a class="textlink" href="ablauf.html">Welche Fotos gut funktionieren</a>
+  </div>
+</section>
+
+<section class="abschnitt dunkel" id="preise" aria-labelledby="preise-titel">
+  <div class="breite">
+    <h2 id="preise-titel">Ein Festpreis. Kein Abo.</h2>
+
+    <div class="angebote">
+      <div class="angebot angebot-start">
+        <h3>Werbekampagne</h3>
+        <p><span class="preis-riesig"><span data-preis="kampagne">149</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
+        <p class="versprechen">4 Videos, 5 Bilder, alles fertig zum Hochladen.</p>
+        <ul class="inhalt">
+          <li>Für ein Produkt</li>
+          <li>4 Videos</li>
+          <li>5 Bilder</li>
+          <li>3 Textvarianten</li>
+          <li>Formate, die gerade laufen</li>
+          <li>1 Korrekturrunde</li>
+        </ul>
+        <a href="#formular" class="knopf" data-waehle="Werbekampagne">Werbekampagne anfragen</a>
+      </div>
+
+      <div class="angebot angebot-einzeln">
+        <h3>Nur ein Video</h3>
+        <p><span class="preis-mittel"><span data-preis="video">49</span>&nbsp;€</span> <span class="preis-art">einmalig</span></p>
+        <ul class="inhalt">
+          <li>Bis zu 15 Sekunden</li>
+          <li>Hochformat</li>
+          <li>Mit Musik und Text</li>
+        </ul>
+        <a href="#formular" class="knopf knopf-hell" data-waehle="Nur ein Video">Ein Video anfragen</a>
       </div>
     </div>
-  </section>
 
+    <p class="klein preis-hinweis">Das Hochladen übernimmst du. Willst du bezahlte Anzeigen schalten, kommt dein Werbebudget dazu. Du zahlst es direkt an Meta, nicht an uns. Angebot für Unternehmen. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
+  </div>
+</section>
+
+<section class="abschnitt hell" aria-labelledby="klartext-titel">
+  <div class="breite klartext-raster">
+    <h2 id="klartext-titel">Was wir dir nicht versprechen.</h2>
+    <div class="klartext">
+      <div><h3>Keine garantierten Verkäufe.</h3><p>Wir sorgen für gute Werbung. Ob jemand kauft, entscheiden auch dein Preis und dein Shop.</p></div>
+      <div><h3>Kein geschöntes Produkt.</h3><p>Form, Farbe, Etikett und Größe bleiben so, wie sie sind. Sonst kommt es enttäuscht zurück.</p></div>
+      <div><h3>Kein Verstecken der KI.</h3><p>Realistisch wirkende KI-Bilder und KI-Videos bekommen einen sichtbaren Hinweis. Der ist in der EU Pflicht, und wir kümmern uns darum.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" id="fragen" aria-labelledby="fragen-titel">
+  <div class="breite">
+    <h2 id="fragen-titel">Fragen, die oft kommen.</h2>
+    <div class="fragen">
+      <details>
+        <summary>Für welche Produkte passt das?</summary>
+        <p>Für alles, was man zeigen und online kaufen kann. Bei Produkten mit strengen Werberegeln, zum Beispiel Alkohol, Nahrungsergänzung oder Medizin, klären wir vorher, was erlaubt ist.</p>
+      </details>
+      <details>
+        <summary>Wer lädt die Videos hoch?</summary>
+        <p>Du. Wir schicken dir alle Videos, Bilder und Texte fertig zu, und du lädst sie auf deinen eigenen Konten hoch. Wir brauchen keine Zugangsdaten von dir.</p>
+      </details>
+      <details>
+        <summary>Muss ich mein Produkt einschicken?</summary>
+        <p>In der Regel nicht. Gute Fotos von allen Seiten reichen.</p>
+      </details>
+      <details>
+        <summary>Was, wenn mir das Ergebnis nicht gefällt?</summary>
+        <p>Du siehst alles vorab, und eine Korrekturrunde ist im Preis enthalten.</p>
+      </details>
+    </div>
+    <a class="textlink fragen-mehr" href="faq.html">Alle Fragen ansehen</a>
+  </div>
+</section>
+
+<section class="abschnitt kontakt" id="kontakt" aria-labelledby="kontakt-titel">
+  <div class="breite">
+    <h2 id="kontakt-titel">Zeig uns dein Produkt.</h2>
+    <p class="einleitung">Wir melden uns innerhalb von 24 Stunden mit einer ersten Idee für deine Kampagne.</p>
+
+    <div class="kontakt-raster">
+      <div>
+        <form class="formular" id="formular" action="https://api.web3forms.com/submit" method="POST" aria-label="Kampagne anfragen">
+          <input type="hidden" name="access_key" value="d79c8712-cd1a-4322-ae8e-49f9805f9264">
+          <input type="hidden" name="subject" value="Neue Anfrage über 9fills.de">
+          <input type="checkbox" name="botcheck" class="falle" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="feld">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" aria-describedby="name-fehler">
+            <p class="feld-fehler" id="name-fehler" hidden>Bitte trag deinen Namen ein.</p>
+          </div>
+          <div class="feld">
+            <label for="email">E-Mail</label>
+            <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-fehler">
+            <p class="feld-fehler" id="email-fehler" hidden>Bitte trag eine gültige E-Mail-Adresse ein.</p>
+          </div>
+          <div class="feld">
+            <label for="produkt">Welches Produkt möchtest du bewerben?</label>
+            <input id="produkt" name="produkt" type="text" required aria-describedby="produkt-fehler">
+            <p class="feld-fehler" id="produkt-fehler" hidden>Bitte schreib kurz, um welches Produkt es geht.</p>
+          </div>
+          <div class="feld">
+            <label for="link">Link zu Shop oder Produkt <span>(freiwillig)</span></label>
+            <input id="link" name="link" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false">
+          </div>
+          <div class="feld">
+            <label for="paket-auswahl">Womit möchtest du starten?</label>
+            <select id="paket-auswahl" name="paket">
+              <option>Werbekampagne</option>
+              <option>Nur ein Video</option>
+              <option selected>Weiß ich noch nicht</option>
+            </select>
+          </div>
+          <div class="feld">
+            <label for="nachricht">Nachricht <span>(freiwillig)</span></label>
+            <textarea id="nachricht" name="message" rows="5"></textarea>
+          </div>
+          <button type="submit" class="knopf">Anfrage senden</button>
+          <p class="meldung" id="formular-fehler" role="alert" hidden>Das hat nicht geklappt. Schreib uns bitte direkt an <a href="mailto:kontakt@9fills.de">kontakt@9fills.de</a>.</p>
+          <p class="klein">Wie wir mit deinen Daten umgehen, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        </form>
+        <p class="meldung" id="formular-danke" role="status" tabindex="-1" hidden>Danke, ist angekommen. Wir melden uns innerhalb von 24 Stunden.</p>
+      </div>
+
+      <ul class="direkt">
+        <li><span>WhatsApp</span><a href="https://wa.me/4917680061752" target="_blank" rel="noopener">Nachricht schreiben</a></li>
+        <li><span>E-Mail</span><a href="mailto:kontakt@9fills.de">kontakt@9fills.de</a></li>
+        <li><span>Telefon</span><a href="tel:+4917680061752">+49 176 80061752</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-about">
-      <a href="index.html" class="logo" aria-label="9fills — zur Startseite">
-        <img src="assets/9fills-logo-combined-inter.svg" alt="9fills" width="140" height="35">
-      </a>
-      <p>KI-Fotoveredelung und KI-Werbevideos für Fahrzeuge aus deinem Bestand — für Social Media, Website und Fahrzeugportale.</p>
-    </div>
-
-    <div class="footer-col">
-      <p class="mono-label">Angebot</p>
-      <ul>
-        <li><a href="#loesung">Fotos</a></li>
-        <li><a href="#werbevideos">Videos</a></li>
-        <li><a href="#preise">Preise</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <p class="mono-label">Unternehmen</p>
-      <ul>
-        <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="ablauf.html">So läuft's ab</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="datenschutz.html">Datenschutz</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-col">
-      <p class="mono-label">Kontakt</p>
+<footer class="fuss dunkel">
+  <div class="breite">
+    <div class="fuss-raster">
+      <div class="fuss-ueber">
+        <a href="#inhalt" class="logo" aria-label="9fills, zur Startseite">9fills</a>
+        <p>Fertige Werbekampagnen für Instagram und Facebook. Für Unternehmen mit eigenem Produkt.</p>
+      </div>
+      <nav aria-label="Angebot">
+        <ul>
+          <li><a href="#beispiele">Beispiele</a></li>
+          <li><a href="ablauf.html">Ablauf</a></li>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="faq.html">Alle Fragen</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Unternehmen">
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </nav>
       <ul>
         <li><a href="mailto:kontakt@9fills.de">kontakt@9fills.de</a></li>
         <li><a href="tel:+4917680061752">+49 176 80061752</a></li>
         <li><a href="https://wa.me/4917680061752" target="_blank" rel="noopener">WhatsApp</a></li>
       </ul>
     </div>
-  </div>
-
-  <div class="container">
-    <div class="footer-bottom">
-      <p class="mono-label">© 2026 9FILLS — ALLE RECHTE VORBEHALTEN</p>
-      <p class="mono-label">SYS_9F / BEREIT</p>
-    </div>
+    <p class="fuss-ende klein">© 2026 9fills</p>
   </div>
 </footer>
 
-<div class="video-lightbox" id="video-lightbox" hidden>
-  <button type="button" class="video-lightbox-close" id="video-lightbox-close" aria-label="Video schließen">×</button>
-  <video id="video-lightbox-video" controls playsinline></video>
-</div>
-
-<script src="js/main.js?v=3"></script>
-<script src="js/black-week.js?v=1"></script>
+<script src="js/config.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
