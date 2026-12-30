@@ -324,8 +324,10 @@ html:not(.js) :is(.reel-szene, .reel-titel, .reel-tasten) { display: none; }
 /* ---------- Trend-Formate ---------- */
 
 .formate-raster { display: grid; gap: 2.5rem; }
-.formate { margin-top: .75rem; border-bottom: 1px solid var(--text); }
-.formate li { padding-block: .8rem; border-top: 1px solid var(--text); font-size: clamp(1.5rem, 2.6vw, 2.25rem); font-weight: 700; font-stretch: 115%; line-height: 1.1; letter-spacing: -.025em; }
+.formate { margin-top: .75rem; border-bottom: 1px solid var(--linie); }
+.formate li { padding-block: 1rem; border-top: 1px solid var(--linie); }
+.formate strong { display: block; font-size: clamp(1.375rem, 2.1vw, 1.75rem); font-weight: 700; font-stretch: 115%; line-height: 1.15; letter-spacing: -.02em; }
+.formate p { margin-top: .4rem; color: var(--text-leise); }
 @media (min-width: 900px) { .formate-raster { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 5rem; } }
 
 /* ---------- Klartext ---------- */
