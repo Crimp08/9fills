@@ -8,10 +8,12 @@
 //   Für Besucher ohne JavaScript steht dieselbe Liste in index.html ("reel-reihe").
 
 const reels = [
-  { name: "Demo Pack",    art: "Verpackung", video: "medien/demo-pack.mp4", poster: "medien/demo-pack.jpg" },
-  { name: "Demo Limo",    art: "Getränk",  video: "medien/demo-limo.mp4",    poster: "medien/demo-limo.jpg" },
-  { name: "Demo Skin",    art: "Kosmetik", video: "medien/demo-skin.mp4",    poster: "medien/demo-skin.webp" },
-  { name: "Demo Atelier", art: "Schmuck",  video: "medien/demo-atelier.mp4", poster: "medien/demo-atelier.webp" }
+  { name: "Demo Pack", art: "Verpackung",   video: "medien/demo-pack.mp4",   poster: "medien/demo-pack.jpg" },
+  { name: "Demo Limo", art: "Getränk",      video: "medien/demo-limo.mp4",   poster: "medien/demo-limo.jpg" },
+  { name: "Demo Pack", art: "Auspackvideo", video: "medien/demo-pack-2.mp4", poster: "medien/demo-pack-2.jpg" }
+  // Geplant, sobald die Videos da sind:
+  // { name: "Demo Skin",    art: "Kosmetik", video: "medien/demo-skin.mp4",    poster: "medien/demo-skin.jpg" },
+  // { name: "Demo Atelier", art: "Schmuck",  video: "medien/demo-atelier.mp4", poster: "medien/demo-atelier.jpg" }
 ];
 
 (function () {

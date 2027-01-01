@@ -198,7 +198,7 @@ html:not(.js) :is(.reel-szene, .reel-titel, .reel-tasten) { display: none; }
 .karte-art { margin-top: .4em; font-size: max(.8125rem, calc(var(--karte) * .07)); line-height: 1.3; color: var(--text-leise); }
 .karte-poster, .karte-video, .karte-schatten { position: absolute; inset: 0; width: 100%; height: 100%; }
 .karte-poster { background: center / cover no-repeat; }
-.karte-video { object-fit: cover; opacity: 0; transition: opacity .2s linear; }
+.karte-video { object-fit: cover; opacity: 0; }
 .laeuft .karte-video { opacity: 1; }
 .karte-schatten { background: var(--bg); }
 .karte-start { position: absolute; inset: 0; display: none; }
