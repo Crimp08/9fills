@@ -9,7 +9,7 @@
 
 const reels = [
   { name: "Demo Pack",    art: "Verpackung", video: "medien/demo-pack.mp4", poster: "medien/demo-pack.jpg" },
-  { name: "Demo Limo",    art: "Getränk",  video: "medien/demo-limo.mp4",    poster: "medien/demo-limo.webp" },
+  { name: "Demo Limo",    art: "Getränk",  video: "medien/demo-limo.mp4",    poster: "medien/demo-limo.jpg" },
   { name: "Demo Skin",    art: "Kosmetik", video: "medien/demo-skin.mp4",    poster: "medien/demo-skin.webp" },
   { name: "Demo Atelier", art: "Schmuck",  video: "medien/demo-atelier.mp4", poster: "medien/demo-atelier.webp" }
 ];
