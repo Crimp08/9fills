@@ -7,10 +7,13 @@
 //   Fehlt eine Datei, zeigt die Karte eine schlichte Fläche mit dem Namen.
 //   Für Besucher ohne JavaScript steht dieselbe Liste in index.html ("reel-reihe").
 
+// Reihenfolge im Kreis: Das erste Reel steht beim Laden vorne, das zweite rechts daneben,
+// dann geht es nach rechts weiter. Das letzte steht links vom ersten.
 const reels = [
-  { name: "Demo Pack", art: "Verpackung",   video: "medien/demo-pack.mp4",   poster: "medien/demo-pack.jpg" },
-  { name: "Demo Limo", art: "Getränk",      video: "medien/demo-limo.mp4",   poster: "medien/demo-limo.jpg" },
-  { name: "Demo Pack", art: "Auspackvideo", video: "medien/demo-pack-2.mp4", poster: "medien/demo-pack-2.jpg" }
+  { name: "Demo Pack",  art: "Verpackung",   video: "medien/demo-pack.mp4",   poster: "medien/demo-pack.jpg" },
+  { name: "Demo Dusch", art: "Duschgel",     video: "medien/demo-dusch.mp4",  poster: "medien/demo-dusch.jpg" },
+  { name: "Demo Limo",  art: "Getränk",      video: "medien/demo-limo.mp4",   poster: "medien/demo-limo.jpg" },
+  { name: "Demo Pack",  art: "Auspackvideo", video: "medien/demo-pack-2.mp4", poster: "medien/demo-pack-2.jpg" }
   // Geplant, sobald die Videos da sind:
   // { name: "Demo Skin",    art: "Kosmetik", video: "medien/demo-skin.mp4",    poster: "medien/demo-skin.jpg" },
   // { name: "Demo Atelier", art: "Schmuck",  video: "medien/demo-atelier.mp4", poster: "medien/demo-atelier.jpg" }
@@ -58,10 +61,17 @@ const reels = [
     return el;
   }
 
+  // Die Liste wiederholt sich auf den Plätzen. Links vom ersten Reel steht immer das letzte der Liste,
+  // und auf dem Platz davor nie dasselbe noch einmal.
+  function reelFuerPlatz(i) {
+    const letztes = reels.length - 1;
+    if (i === anzahl - 1) return letztes;
+    if (i === anzahl - 2 && i % reels.length === letztes) return Math.min(1, letztes);
+    return i % reels.length;
+  }
+
   const karten = Array.from({ length: anzahl }, function (_, i) {
-    // Im Kreis liegen der letzte und der erste Platz nebeneinander: dort nicht zweimal dasselbe Reel.
-    const doppelt = i === anzahl - 1 && i % reels.length === 0 && reels.length > 2;
-    const reel = reels[doppelt ? 2 : i % reels.length];
+    const reel = reels[reelFuerPlatz(i)];
     const el = element("div", "karte");
     const front = element("div", "karte-front");
     const poster = element("div", "karte-poster");
