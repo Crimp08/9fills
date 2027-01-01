@@ -3,11 +3,12 @@
 // REELS TAUSCHEN
 //   Datei in medien/ ablegen und hier eintragen, fertig.
 //     video   MP4 (H.264), 720 x 1280 px, höchstens etwa 2 MB
-//     poster  WebP, 720 x 1280 px
+//     poster  WebP oder JPG, 720 x 1280 px
 //   Fehlt eine Datei, zeigt die Karte eine schlichte Fläche mit dem Namen.
 //   Für Besucher ohne JavaScript steht dieselbe Liste in index.html ("reel-reihe").
 
 const reels = [
+  { name: "Demo Pack",    art: "Verpackung", video: "medien/demo-pack.mp4", poster: "medien/demo-pack.jpg" },
   { name: "Demo Limo",    art: "Getränk",  video: "medien/demo-limo.mp4",    poster: "medien/demo-limo.webp" },
   { name: "Demo Skin",    art: "Kosmetik", video: "medien/demo-skin.mp4",    poster: "medien/demo-skin.webp" },
   { name: "Demo Atelier", art: "Schmuck",  video: "medien/demo-atelier.mp4", poster: "medien/demo-atelier.webp" }
@@ -56,7 +57,9 @@ const reels = [
   }
 
   const karten = Array.from({ length: anzahl }, function (_, i) {
-    const reel = reels[i % reels.length];
+    // Im Kreis liegen der letzte und der erste Platz nebeneinander: dort nicht zweimal dasselbe Reel.
+    const doppelt = i === anzahl - 1 && i % reels.length === 0 && reels.length > 2;
+    const reel = reels[doppelt ? 2 : i % reels.length];
     const el = element("div", "karte");
     const front = element("div", "karte-front");
     const poster = element("div", "karte-poster");
